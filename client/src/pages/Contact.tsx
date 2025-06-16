@@ -123,7 +123,9 @@ export default function Contact() {
                         </FormControl>
                         <SelectContent>
                           <SelectItem value="General Inquiry">General Inquiry</SelectItem>
-                          <SelectItem value="Partnership Opportunity">Partnership Opportunity</SelectItem>
+                          <SelectItem value="CSI Partnership">CSI Partnership</SelectItem>
+                          <SelectItem value="Corporate Partnership">Corporate Partnership</SelectItem>
+                          <SelectItem value="Computer Centre Support">Computer Centre Support</SelectItem>
                           <SelectItem value="Volunteer Interest">Volunteer Interest</SelectItem>
                           <SelectItem value="Donation Information">Donation Information</SelectItem>
                         </SelectContent>
@@ -216,6 +218,37 @@ export default function Contact() {
                 <i className="fab fa-instagram text-pink-500 mr-2"></i>@GDRF_KZN<br />
                 <i className="fab fa-facebook text-blue-600 mr-2"></i>Global Disaster Relief Foundation NPC
               </p>
+            </div>
+
+            {/* CSI Partnership Information */}
+            <div className="bg-blue-50 p-6 rounded-xl mb-8">
+              <h3 className="text-xl font-inter font-semibold text-neutral-900 mb-4">CSI Partnership Opportunities</h3>
+              <div className="space-y-3 text-sm text-neutral-900">
+                <div className="flex items-start">
+                  <i className="fas fa-check-circle text-secondary mr-3 mt-1"></i>
+                  <div>
+                    <strong>Section 18A Tax Benefits:</strong> All donations qualify for tax deductions under South African tax law
+                  </div>
+                </div>
+                <div className="flex items-start">
+                  <i className="fas fa-check-circle text-secondary mr-3 mt-1"></i>
+                  <div>
+                    <strong>Computer Centre Sponsorship:</strong> Support digital literacy programs and equipment needs
+                  </div>
+                </div>
+                <div className="flex items-start">
+                  <i className="fas fa-check-circle text-secondary mr-3 mt-1"></i>
+                  <div>
+                    <strong>Skills-Based Volunteering:</strong> Contribute professional expertise to our programs
+                  </div>
+                </div>
+                <div className="flex items-start">
+                  <i className="fas fa-check-circle text-secondary mr-3 mt-1"></i>
+                  <div>
+                    <strong>Strategic Partnerships:</strong> Long-term collaborations aligned with corporate sustainability goals
+                  </div>
+                </div>
+              </div>
             </div>
 
             {/* Impact Stats */}

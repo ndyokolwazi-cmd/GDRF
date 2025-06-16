@@ -5,7 +5,7 @@ export default function Work() {
         <div className="text-center mb-16">
           <h1 className="text-4xl font-inter font-bold text-neutral-900 mb-4">Our Work</h1>
           <p className="text-xl text-neutral-900 max-w-3xl mx-auto">
-            We focus on three key areas to create lasting change in communities across South Africa.
+            We focus on four key areas to create lasting change in communities across South Africa, including our innovative Computer Centre initiative.
           </p>
         </div>
 
@@ -94,10 +94,59 @@ export default function Work() {
             </div>
           </div>
 
-          {/* Community Upliftment Section */}
+          {/* Computer Centre Section */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="grid lg:grid-cols-2 gap-0">
               <div className="p-8 lg:p-12">
+                <div className="flex items-center mb-6">
+                  <div className="bg-blue-500 bg-opacity-10 p-4 rounded-lg mr-4">
+                    <i className="fas fa-computer text-3xl text-blue-500"></i>
+                  </div>
+                  <h2 className="text-3xl font-inter font-bold text-neutral-900">Computer Centre</h2>
+                </div>
+                <p className="text-lg text-neutral-900 mb-6">
+                  Our Computer Centre initiative bridges the digital divide by providing essential computer skills and digital literacy training. This program empowers community members with the technological skills needed for modern employment and entrepreneurship opportunities.
+                </p>
+                <div className="grid sm:grid-cols-2 gap-4 mb-6">
+                  <div className="bg-neutral-50 p-4 rounded-lg">
+                    <h4 className="font-semibold text-neutral-900 mb-2">Digital Literacy Training</h4>
+                    <p className="text-sm text-neutral-900">Basic computer skills, internet navigation, and digital communication.</p>
+                  </div>
+                  <div className="bg-neutral-50 p-4 rounded-lg">
+                    <h4 className="font-semibold text-neutral-900 mb-2">Office Skills Programs</h4>
+                    <p className="text-sm text-neutral-900">Microsoft Office suite, document creation, and data management.</p>
+                  </div>
+                  <div className="bg-neutral-50 p-4 rounded-lg">
+                    <h4 className="font-semibold text-neutral-900 mb-2">Job Preparation</h4>
+                    <p className="text-sm text-neutral-900">CV writing, online job searching, and digital interview skills.</p>
+                  </div>
+                  <div className="bg-neutral-50 p-4 rounded-lg">
+                    <h4 className="font-semibold text-neutral-900 mb-2">Youth Programs</h4>
+                    <p className="text-sm text-neutral-900">Coding basics, online learning platforms, and digital entrepreneurship.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="h-64 lg:h-auto">
+                <img
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+                  alt="Computer centre digital literacy training"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Community Upliftment Section */}
+          <div className="bg-white rounded-xl shadow-md overflow-hidden">
+            <div className="grid lg:grid-cols-2 gap-0">
+              <div className="h-64 lg:h-auto order-2 lg:order-1">
+                <img
+                  src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+                  alt="Community development project"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="p-8 lg:p-12 order-1 lg:order-2">
                 <div className="flex items-center mb-6">
                   <div className="bg-accent bg-opacity-10 p-4 rounded-lg mr-4">
                     <i className="fas fa-users text-3xl text-accent"></i>
@@ -126,13 +175,49 @@ export default function Work() {
                   </div>
                 </div>
               </div>
-              <div className="h-64 lg:h-auto">
-                <img
-                  src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Community development project"
-                  className="w-full h-full object-cover"
-                />
+            </div>
+          </div>
+        </div>
+
+        {/* CSI Partnership Section */}
+        <div className="mt-20">
+          <div className="bg-gradient-to-r from-primary to-secondary text-white rounded-xl p-8 lg:p-12">
+            <div className="text-center mb-8">
+              <h2 className="text-3xl font-inter font-bold mb-4">Partnership & CSI Opportunities</h2>
+              <p className="text-xl opacity-90 max-w-4xl mx-auto">
+                Join us in creating lasting impact through Corporate Social Investment partnerships and strategic collaborations that benefit communities across South Africa.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-8">
+              <div className="text-center">
+                <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                  <i className="fas fa-handshake text-3xl"></i>
+                </div>
+                <h3 className="text-xl font-semibold mb-3">Corporate Partnerships</h3>
+                <p className="opacity-90">Strategic partnerships with businesses to amplify community impact and corporate social responsibility goals.</p>
               </div>
+              <div className="text-center">
+                <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                  <i className="fas fa-donate text-3xl"></i>
+                </div>
+                <h3 className="text-xl font-semibold mb-3">Donation Programs</h3>
+                <p className="opacity-90">Flexible donation opportunities including one-time contributions, monthly giving, and project-specific funding.</p>
+              </div>
+              <div className="text-center">
+                <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                  <i className="fas fa-users-cog text-3xl"></i>
+                </div>
+                <h3 className="text-xl font-semibold mb-3">Skills-Based Volunteering</h3>
+                <p className="opacity-90">Professional volunteers contributing expertise in technology, training, and capacity building for our programs.</p>
+              </div>
+            </div>
+            <div className="text-center mt-8">
+              <a
+                href="/contact"
+                className="bg-white text-primary hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-colors inline-flex items-center"
+              >
+                Partner With Us <i className="fas fa-arrow-right ml-2"></i>
+              </a>
             </div>
           </div>
         </div>

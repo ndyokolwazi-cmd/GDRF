@@ -37,26 +37,26 @@ export class MemStorage implements IStorage {
   private initializeBlogPosts() {
     const samplePosts: InsertBlogPost[] = [
       {
-        title: "June 2025 Update: Emergency Response in KwaZulu-Natal",
-        content: "This month, GDRF mobilized rapidly to assist communities affected by severe flooding in the KwaZulu-Natal region. Our emergency response teams distributed essential supplies to over 500 families and established temporary shelters for displaced residents.\n\nThe flooding, which began on June 10th, displaced hundreds of families across multiple communities. Within 24 hours of the disaster, our emergency response team was on the ground, coordinating with local authorities to provide immediate relief.\n\nOur response included:\n- Distribution of emergency food packages to 500+ families\n- Establishment of 3 temporary shelter sites\n- Provision of clean water and sanitation facilities\n- Medical assistance through our mobile health units\n- Coordination with local schools to ensure continued education for children\n\nWe are grateful for the overwhelming support from our donors and volunteers who made this rapid response possible. Recovery efforts are ongoing, and we continue to work with affected communities to rebuild and strengthen their resilience against future disasters.",
-        excerpt: "This month, GDRF mobilized rapidly to assist communities affected by severe flooding in the KwaZulu-Natal region. Our emergency response teams distributed essential supplies to over 500 families and established temporary shelters for displaced residents.",
-        imageUrl: "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+        title: "June 2025 Update: Computer Centre Launch & Emergency Response",
+        content: "This month marks a significant milestone for GDRF with the official launch of our Computer Centre initiative alongside our continued emergency response efforts in KwaZulu-Natal.\n\n**Computer Centre Launch**\nWe are excited to announce the opening of our state-of-the-art Computer Centre, designed to bridge the digital divide in our communities. The centre features 20 modern workstations, high-speed internet connectivity, and specialized software for digital literacy training.\n\nOur Computer Centre programs include:\n- Basic digital literacy for adults\n- Advanced computer skills for job seekers\n- Youth coding and programming workshops\n- Small business digital marketing training\n- Online education support for students\n\n**Emergency Response Efforts**\nSimultaneously, our emergency response teams mobilized to assist communities affected by severe flooding in the region. We distributed essential supplies to over 500 families and established temporary shelters for displaced residents.\n\n**CSI Partnership Opportunities**\nWe invite corporate partners to join us in expanding these initiatives. Your CSI investment can help us reach more communities and provide cutting-edge digital training that creates lasting employment opportunities.\n\nFor partnership inquiries, please contact us at office@gdrf.co.za",
+        excerpt: "GDRF launches innovative Computer Centre initiative while continuing emergency response efforts, creating new CSI partnership opportunities for digital literacy and community empowerment.",
+        imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
         featured: true,
         published: true
       },
       {
-        title: "New School Infrastructure Project Launched",
-        content: "Construction begins on our latest school rebuilding initiative in rural KwaZulu-Natal. This project will provide modern educational facilities for over 300 students in the community.\n\nThe new facility will include:\n- 8 fully equipped classrooms\n- Science and computer laboratories\n- Library and resource center\n- Safe playground and sports facilities\n- Solar power system for sustainable energy\n\nThis project represents our commitment to educational excellence and sustainable development in underserved communities.",
-        excerpt: "Construction begins on our latest school rebuilding initiative...",
+        title: "New School Infrastructure Project with Digital Integration",
+        content: "Construction begins on our latest school rebuilding initiative in rural KwaZulu-Natal, featuring integrated computer laboratory facilities. This project will provide modern educational facilities for over 300 students.\n\nThe new facility will include:\n- 8 fully equipped classrooms\n- Dedicated computer laboratory with 15 workstations\n- Science laboratory with modern equipment\n- Library and digital resource center\n- Solar power system for sustainable energy\n- High-speed internet connectivity\n\nThis project represents our commitment to 21st-century education that prepares students for the digital economy. Corporate sponsors are welcome to support specific components through our CSI partnership program.",
+        excerpt: "New school project combines traditional infrastructure with modern computer facilities and digital integration for comprehensive education.",
         imageUrl: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=200",
         featured: false,
         published: true
       },
       {
-        title: "Skills Development Program Graduates 50 Participants",
-        content: "Celebrating successful completion of our community empowerment initiative that equipped participants with valuable trade skills and entrepreneurship training.\n\nProgram highlights:\n- 50 participants completed certification in various trades\n- 85% job placement rate within 3 months\n- 15 new small businesses established\n- Ongoing mentorship and support provided\n\nThis program demonstrates our commitment to sustainable community development through skills empowerment and economic opportunity creation.",
-        excerpt: "Celebrating successful completion of our community empowerment initiative...",
-        imageUrl: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=200",
+        title: "Digital Skills Program Transforms Community Employment",
+        content: "Our inaugural Computer Centre program has successfully graduated 30 participants in digital literacy and computer skills, with remarkable employment outcomes.\n\nProgram achievements:\n- 30 participants completed digital literacy certification\n- 90% job placement rate within 2 months\n- 12 participants started online businesses\n- 8 participants enrolled in advanced IT courses\n- Average income increase of 150% among graduates\n\n**Corporate Partnership Impact**\nThis success was made possible through generous CSI support from our corporate partners who sponsored equipment, training materials, and instructor fees. The program demonstrates the transformative power of digital literacy in creating sustainable employment opportunities.\n\n**Next Phase Expansion**\nWe are now seeking additional CSI partners to expand the program to serve 100 participants quarterly. Investment opportunities include equipment sponsorship, training program funding, and scholarship support.\n\nContact us to learn about Section 18A tax benefits and partnership opportunities.",
+        excerpt: "Computer Centre program achieves 90% job placement rate, creating sustainable employment through digital skills training with corporate CSI support.",
+        imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=200",
         featured: false,
         published: true
       }
@@ -119,7 +119,10 @@ export class MemStorage implements IStorage {
   async createBlogPost(insertPost: InsertBlogPost): Promise<BlogPost> {
     const id = this.postId++;
     const post: BlogPost = { 
-      ...insertPost, 
+      ...insertPost,
+      imageUrl: insertPost.imageUrl || null,
+      featured: insertPost.featured || false,
+      published: insertPost.published || true,
       id, 
       createdAt: new Date() 
     };
