@@ -1,0 +1,81 @@
+Create a responsive, professional website for a nonprofit organization called Global Disaster Relief Foundation (GDRF). The site should be modern, minimal, and inspired by directrelief.org—bright visuals, clean layout, and intuitive navigation.
+
+✅ Design Goals:
+
+Simple and impactful design.
+
+Corporate colors with white space, bright accents.
+
+Large banners or hero sections with images.
+
+Mobile responsive.
+
+Easy-to-update blog/news section for monthly updates.
+
+🧾 Pages/Sections to Include:
+
+Home Page
+
+Hero section with welcome message and call-to-action (e.g., “Support Our Work”).
+
+Highlights of GDRF's three focus areas: Education, Disaster Relief, and Community Upliftment.
+
+Featured blog post/news article.
+
+About Us
+
+Brief intro: “Global Disaster Relief Foundation (GDRF) is a nonprofit company registered in South Africa under Section 18A of the Income Tax Act. Our mission is to educate, uplift, and provide emergency relief to communities in need.”
+
+Mention legal status: Non-profit Company (NPC) with legal personality and perpetual succession.
+
+Include a timeline or key milestones.
+
+Our Work (subsections or tabs for):
+
+Education (field trips, scholarships, school rebuilding, etc.)
+
+Disaster Relief (emergency response, aid distribution, shelters)
+
+Community Upliftment (livelihood programs, health facilities, empowerment)
+
+Blog or Newsroom
+
+Should allow monthly posting of articles/updates.
+
+Include one placeholder article titled “June 2025 Update”.
+
+Contact Page
+
+Contact form.
+
+Details:
+
+📍 Address: 23 Morling Street, Howick
+
+☎️ Tel: 033 004 0058
+
+📧 Email: office@gdrf.co.za
+
+📱 Instagram: @GDRF_KZN
+
+📘 Facebook: Global Disaster Relief Foundation NPC
+
+Footer
+
+Quick links to pages.
+
+Contact details.
+
+Social media icons.
+
+Copyright © 2025 GDRF. All Rights Reserved.
+
+📦 Technical Requirements:
+
+Built in HTML, CSS, and JS or React (based on Replit stack).
+
+Allow blog content to be added easily (e.g., Markdown or simple HTML post template).
+
+Ready for deployment on a custom domain.
+
+🖼️ Placeholder images can be used, but code should allow for easy image replacement.
