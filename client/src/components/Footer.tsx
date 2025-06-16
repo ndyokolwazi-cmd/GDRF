@@ -8,7 +8,7 @@ export default function Footer() {
               <img 
                 src="/src/assets/gdrf-logo.jpeg" 
                 alt="GDRF Logo" 
-                className="h-12 w-auto mr-3 brightness-0 invert"
+                className="h-36 w-36 mr-3 rounded-full object-cover"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
