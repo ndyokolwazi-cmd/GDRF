@@ -28,7 +28,7 @@ export default function Navigation() {
               <img 
                 src="/src/assets/gdrf-logo.jpeg" 
                 alt="GDRF Logo" 
-                className="h-30 w-30 mr-3 rounded-full object-cover"
+                className="h-12 w-12 mr-3 rounded-full object-cover"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
