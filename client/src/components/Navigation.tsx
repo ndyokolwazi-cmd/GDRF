@@ -24,8 +24,17 @@ export default function Navigation() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <Link href="/" className="flex-shrink-0">
-              <span className="text-2xl font-inter font-bold text-primary">GDRF</span>
+            <Link href="/" className="flex-shrink-0 flex items-center">
+              <img 
+                src="/src/assets/gdrf-logo.jpeg" 
+                alt="GDRF Logo" 
+                className="h-10 w-auto mr-3"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none';
+                  e.currentTarget.nextElementSibling?.classList.remove('hidden');
+                }}
+              />
+              <span className="text-2xl font-inter font-bold text-primary hidden">GDRF</span>
             </Link>
           </div>
           
@@ -50,10 +59,10 @@ export default function Navigation() {
                 className="bg-accent hover:bg-orange-600 text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors"
                 onClick={(e) => {
                   e.preventDefault();
-                  alert("Donation functionality would be integrated with payment processor like PayPal, Stripe, or local payment gateways.");
+                  alert("Donation and CSI partnership opportunities available. Contact us to learn more about supporting our Computer Centre and community programs.");
                 }}
               >
-                Donate
+                Donate/CSI
               </a>
             </div>
           </div>
@@ -94,10 +103,10 @@ export default function Navigation() {
                 onClick={(e) => {
                   e.preventDefault();
                   setIsMobileMenuOpen(false);
-                  alert("Donation functionality would be integrated with payment processor like PayPal, Stripe, or local payment gateways.");
+                  alert("Donation and CSI partnership opportunities available. Contact us to learn more about supporting our Computer Centre and community programs.");
                 }}
               >
-                Donate
+                Donate/CSI
               </a>
             </div>
           </div>

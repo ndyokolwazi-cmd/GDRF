@@ -5,7 +5,16 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div className="md:col-span-2">
             <div className="flex items-center mb-4">
-              <span className="text-3xl font-inter font-bold text-white">GDRF</span>
+              <img 
+                src="/src/assets/gdrf-logo.jpeg" 
+                alt="GDRF Logo" 
+                className="h-12 w-auto mr-3 brightness-0 invert"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none';
+                  e.currentTarget.nextElementSibling?.classList.remove('hidden');
+                }}
+              />
+              <span className="text-3xl font-inter font-bold text-white hidden">GDRF</span>
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
               Global Disaster Relief Foundation is committed to creating lasting change through education, emergency response, and community development across South Africa.

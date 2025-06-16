@@ -34,7 +34,7 @@ export default function Home() {
               className="bg-accent hover:bg-orange-600 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-all transform hover:scale-105 shadow-lg"
               onClick={(e) => {
                 e.preventDefault();
-                alert("Donation functionality would be integrated with payment processor like PayPal, Stripe, or local payment gateways.");
+                alert("Donation and CSI partnership opportunities available. Support our Computer Centre and community programs.");
               }}
             >
               Support Our Work
@@ -57,7 +57,7 @@ export default function Home() {
             <p className="text-xl text-neutral-900 max-w-3xl mx-auto">We focus on three key areas to create lasting change in communities across South Africa.</p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Education */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
               <img
@@ -70,13 +70,36 @@ export default function Home() {
                   <div className="bg-secondary bg-opacity-10 p-3 rounded-lg mr-4">
                     <i className="fas fa-graduation-cap text-2xl text-secondary"></i>
                   </div>
-                  <h3 className="text-2xl font-inter font-semibold text-neutral-900">Education</h3>
+                  <h3 className="text-xl font-inter font-semibold text-neutral-900">Education</h3>
                 </div>
-                <p className="text-neutral-900 mb-4">Empowering young minds through field trips, scholarships, school rebuilding projects, and educational resources.</p>
-                <ul className="text-sm text-neutral-900 space-y-2">
+                <p className="text-neutral-900 mb-4 text-sm">Empowering young minds through field trips, scholarships, and school rebuilding projects.</p>
+                <ul className="text-sm text-neutral-900 space-y-1">
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Educational field trips</li>
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Scholarship programs</li>
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>School infrastructure</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Computer Centre */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
+                alt="Computer centre digital literacy"
+                className="w-full h-48 object-cover"
+              />
+              <div className="p-6">
+                <div className="flex items-center mb-4">
+                  <div className="bg-blue-500 bg-opacity-10 p-3 rounded-lg mr-4">
+                    <i className="fas fa-computer text-2xl text-blue-500"></i>
+                  </div>
+                  <h3 className="text-xl font-inter font-semibold text-neutral-900">Computer Centre</h3>
+                </div>
+                <p className="text-neutral-900 mb-4 text-sm">Digital literacy and computer skills training for community empowerment and job readiness.</p>
+                <ul className="text-sm text-neutral-900 space-y-1">
+                  <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Digital literacy training</li>
+                  <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Computer skills programs</li>
+                  <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Job preparation courses</li>
                 </ul>
               </div>
             </div>
@@ -93,10 +116,10 @@ export default function Home() {
                   <div className="bg-primary bg-opacity-10 p-3 rounded-lg mr-4">
                     <i className="fas fa-hands-helping text-2xl text-primary"></i>
                   </div>
-                  <h3 className="text-2xl font-inter font-semibold text-neutral-900">Disaster Relief</h3>
+                  <h3 className="text-xl font-inter font-semibold text-neutral-900">Disaster Relief</h3>
                 </div>
-                <p className="text-neutral-900 mb-4">Rapid emergency response, aid distribution, and temporary shelter provision during natural disasters and crises.</p>
-                <ul className="text-sm text-neutral-900 space-y-2">
+                <p className="text-neutral-900 mb-4 text-sm">Rapid emergency response, aid distribution, and temporary shelter provision during crises.</p>
+                <ul className="text-sm text-neutral-900 space-y-1">
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Emergency response</li>
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Aid distribution</li>
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Temporary shelters</li>
@@ -116,10 +139,10 @@ export default function Home() {
                   <div className="bg-accent bg-opacity-10 p-3 rounded-lg mr-4">
                     <i className="fas fa-users text-2xl text-accent"></i>
                   </div>
-                  <h3 className="text-2xl font-inter font-semibold text-neutral-900">Community Upliftment</h3>
+                  <h3 className="text-xl font-inter font-semibold text-neutral-900">Community Upliftment</h3>
                 </div>
-                <p className="text-neutral-900 mb-4">Building sustainable livelihoods through skills development, health facilities, and economic empowerment programs.</p>
-                <ul className="text-sm text-neutral-900 space-y-2">
+                <p className="text-neutral-900 mb-4 text-sm">Building sustainable livelihoods through skills development and economic empowerment.</p>
+                <ul className="text-sm text-neutral-900 space-y-1">
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Livelihood programs</li>
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Health facilities</li>
                   <li className="flex items-center"><i className="fas fa-check text-secondary mr-2"></i>Skills empowerment</li>
