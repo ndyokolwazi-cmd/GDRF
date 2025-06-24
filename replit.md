@@ -83,11 +83,23 @@ The application is configured for deployment on Replit with the following setup:
 - **Modules**: Node.js 20, Web, PostgreSQL 16
 - **File Structure**: Separates client and server code with shared schemas
 
+## Recent Changes
+
+✓ Updated homepage tagline to "Empowering Communities, Restoring Lives"
+✓ Restructured focus areas to three key programs: Disaster Preparedness, Skills Development, and Community Upliftment
+✓ Added Nelson Mandela quote and Ubuntu philosophy to About page
+✓ Created dedicated Computer Centre page with program details
+✓ Added Featured Programs section with Computer Centre and Nelson Mandela Partnership highlights
+✓ Implemented Get Involved section with four CTAs: Donate, Volunteer, Partner, and Sponsor
+✓ Updated impact statistics to reflect actual numbers (400+ students, 10+ emergency responses)
+✓ Enhanced social media links in footer with proper accessibility and engagement messaging
+✓ Updated navigation to include Computer Centre as a dedicated page
+
 ## Changelog
 
 ```
 Changelog:
-- June 24, 2025. Initial setup
+- June 24, 2025. Initial setup and content updates per user requirements
 ```
 
 ## User Preferences

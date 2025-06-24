@@ -130,9 +130,133 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Featured Sections */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-inter font-bold text-neutral-900 mb-4">Featured Programs</h2>
+            <p className="text-xl text-neutral-900 max-w-3xl mx-auto">Discover our key initiatives making a difference in communities across South Africa.</p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            {/* Computer Centre Feature */}
+            <div className="bg-blue-50 rounded-xl p-8 card-hover">
+              <div className="flex items-center mb-6">
+                <div className="bg-blue-500 bg-opacity-10 p-4 rounded-lg mr-4">
+                  <i className="fas fa-laptop text-3xl text-blue-500"></i>
+                </div>
+                <h3 className="text-2xl font-inter font-bold text-neutral-900">Computer Centre Launch</h3>
+              </div>
+              <p className="text-neutral-900 mb-6">
+                Our new Computer Centre provides basic computer literacy training for youth, focusing on data management and essential digital skills to prepare them for future employment opportunities.
+              </p>
+              <Link
+                href="/computer-centre"
+                className="inline-flex items-center text-blue-500 hover:text-blue-600 font-semibold"
+              >
+                Learn More <i className="fas fa-arrow-right ml-2"></i>
+              </Link>
+            </div>
+
+            {/* Nelson Mandela Partnership */}
+            <div className="bg-green-50 rounded-xl p-8 card-hover">
+              <div className="flex items-center mb-6">
+                <div className="bg-green-500 bg-opacity-10 p-4 rounded-lg mr-4">
+                  <i className="fas fa-handshake text-3xl text-green-500"></i>
+                </div>
+                <h3 className="text-2xl font-inter font-bold text-neutral-900">Nelson Mandela Partnership</h3>
+              </div>
+              <p className="text-neutral-900 mb-6">
+                We collaborate with the Nelson Mandela Capture Site Museum to facilitate important community dialogues and educational programs that embody the spirit of Ubuntu and social justice.
+              </p>
+              <Link
+                href="/about"
+                className="inline-flex items-center text-green-500 hover:text-green-600 font-semibold"
+              >
+                Read More <i className="fas fa-arrow-right ml-2"></i>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get Involved Section */}
+      <section className="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-inter font-bold text-white mb-6">Get Involved</h2>
+            <p className="text-xl text-white mb-8 max-w-3xl mx-auto opacity-90">
+              Every contribution makes a difference. Help us build stronger, more resilient communities across South Africa.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Donate */}
+            <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 text-center card-hover">
+              <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                <i className="fas fa-heart text-3xl text-white"></i>
+              </div>
+              <h3 className="text-xl font-semibold text-white mb-3">Donate</h3>
+              <p className="text-white opacity-90 mb-4 text-sm">Support our programs with a financial contribution that directly impacts communities in need.</p>
+              <Link
+                href="/contact"
+                className="bg-white text-primary hover:bg-gray-100 px-6 py-2 rounded-lg font-semibold transition-colors inline-block"
+              >
+                Donate Now
+              </Link>
+            </div>
+
+            {/* Volunteer */}
+            <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 text-center card-hover">
+              <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                <i className="fas fa-hands-helping text-3xl text-white"></i>
+              </div>
+              <h3 className="text-xl font-semibold text-white mb-3">Volunteer</h3>
+              <p className="text-white opacity-90 mb-4 text-sm">Join our team of dedicated volunteers and make a hands-on difference in your community.</p>
+              <Link
+                href="/contact"
+                className="bg-accent hover:bg-orange-600 text-white px-6 py-2 rounded-lg font-semibold transition-colors inline-block"
+              >
+                Get Involved
+              </Link>
+            </div>
+
+            {/* Partner */}
+            <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 text-center card-hover">
+              <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                <i className="fas fa-handshake text-3xl text-white"></i>
+              </div>
+              <h3 className="text-xl font-semibold text-white mb-3">Partner</h3>
+              <p className="text-white opacity-90 mb-4 text-sm">Explore CSI partnership opportunities and corporate collaboration to amplify our impact.</p>
+              <Link
+                href="/contact"
+                className="bg-secondary hover:bg-teal-600 text-white px-6 py-2 rounded-lg font-semibold transition-colors inline-block"
+              >
+                Partner With Us
+              </Link>
+            </div>
+
+            {/* Sponsor */}
+            <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 text-center card-hover">
+              <div className="bg-white bg-opacity-20 p-4 rounded-lg inline-block mb-4">
+                <i className="fas fa-star text-3xl text-white"></i>
+              </div>
+              <h3 className="text-xl font-semibold text-white mb-3">Sponsor</h3>
+              <p className="text-white opacity-90 mb-4 text-sm">Sponsor specific programs or events and receive recognition for your community investment.</p>
+              <Link
+                href="/contact"
+                className="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-2 rounded-lg font-semibold transition-colors inline-block"
+              >
+                Sponsor Us
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Featured Blog Post Section */}
       {featuredPost && (
-        <section className="py-20 bg-white">
+        <section className="py-20 bg-neutral-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-inter font-bold text-neutral-900 mb-4">Latest Update</h2>

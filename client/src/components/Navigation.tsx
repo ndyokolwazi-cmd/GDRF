@@ -9,6 +9,7 @@ export default function Navigation() {
     { href: "/", label: "Home" },
     { href: "/about", label: "About Us" },
     { href: "/work", label: "Our Work" },
+    { href: "/computer-centre", label: "Computer Centre" },
     { href: "/blog", label: "News" },
     { href: "/contact", label: "Contact" },
   ];
