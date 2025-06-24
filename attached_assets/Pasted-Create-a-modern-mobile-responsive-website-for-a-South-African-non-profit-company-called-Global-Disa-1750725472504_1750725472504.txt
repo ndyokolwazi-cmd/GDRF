@@ -1,0 +1,136 @@
+Create a modern, mobile-responsive website for a South African non-profit company called Global Disaster Relief Foundation (GDRF).
+
+🔶 Design Goals
+Mimic the simplicity, brightness, and layout of https://www.directrelief.org
+
+Clean white backgrounds with bold imagery (real images will be supplied)
+
+Clear calls-to-action (Donate, Volunteer, Partner)
+
+Easy-to-update monthly blog/news section
+
+Display real-world impact
+
+Mobile-first and accessible
+
+📄 Pages & Sections
+1. Home Page
+Tagline: "Empowering Communities, Restoring Lives"
+
+Intro paragraph:
+
+GDRF is dedicated to demonstrating the principles of Ubuntu through tangible actions. Our focus areas include disaster preparedness and relief, educational upliftment, and fostering resilience in vulnerable communities. To fulfill these objectives, we aim to secure funding to address our operational challenges and expand our reach, ensuring that we can continue to make a meaningful impact.
+
+Quick highlights of:
+
+Disaster Preparedness
+
+Skills Development
+
+Community Upliftment
+
+Impact Stats:
+
+400+ students supported
+
+10+ emergency responses
+
+Featured Links:
+
+📌 Computer Centre Launch (own section or page)
+
+📰 June 2025 Update (monthly blog post)
+
+💳 Donate (with Back-a-Buddy and Quicket)
+
+2. About Us
+Section 18A non-profit company (registered in South Africa)
+
+Inspired by Nelson Mandela’s quote:
+
+“Education is the most powerful weapon which you can use to change the world.”
+
+Values: compassion, integrity, sustainable development, Ubuntu
+
+Collaboration with the Nelson Mandela Capture Site Museum
+
+3. Our Work
+Break this into three sections:
+
+Disaster Preparedness & Relief
+
+Bilingual flyer distribution
+
+MOUs with COGTA & Provincial Disaster Centre
+
+Emergency responses
+
+Community Upliftment
+
+Youth workshops, hygiene packs, clean-ups
+
+Consent workshop for Grade 5–7 girls
+
+Dialogues at NMCSM
+
+G20 DRR participation
+
+Skills Development & Training
+
+Basic computer literacy with Olwazini Discovery Centre
+
+Youth engagement events and exhibitions
+
+Do not include scholarships, school rebuilding, temporary shelters, health facilities, or infrastructure development.
+
+4. Computer Centre Launch
+Dedicated section or page
+
+Focus on:
+
+Basic computer literacy for youth
+
+Detail how the program is facilitated
+
+Indicate which modules cover data management
+
+5. News & Blog
+Monthly updates
+
+Add one post titled June 2025 Update
+
+Make it easy to add new HTML or Markdown posts
+
+6. Get Involved
+4 CTAs: Volunteer, Partner, Advocate, Donate
+
+Embed donation buttons with:
+
+Back-a-Buddy
+
+Quicket
+
+Contact form for partners and volunteers
+
+7. Contact Page
+Include:
+
+📍 23 Morling Street, Howick
+
+☎️ 033 004 0058
+
+📧 office@gdrf.co.za
+
+📱 Instagram: @GDRF_KZN
+
+📘 Facebook: Global Disaster Relief Foundation NPC
+
+⚙️ Technical Notes
+Built in HTML/CSS/JS or React (Replit-compatible)
+
+Blog/news section should use editable HTML or Markdown files
+
+Placeholder images will be replaced with real photos
+
+Ready for domain deployment
+

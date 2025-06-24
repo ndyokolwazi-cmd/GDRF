@@ -6,9 +6,9 @@ export default function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center mb-4">
               <img 
-                src="/src/assets/gdrf-logo.jpeg" 
+                src="/src/assets/gdrf-new-logo.png" 
                 alt="GDRF Logo" 
-                className="h-16 w-16 mr-3 rounded-full object-cover"
+                className="h-16 w-16 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');

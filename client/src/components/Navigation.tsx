@@ -26,9 +26,9 @@ export default function Navigation() {
           <div className="flex items-center">
             <Link href="/" className="flex-shrink-0 flex items-center">
               <img 
-                src="/src/assets/gdrf-logo.jpeg" 
+                src="/src/assets/gdrf-new-logo.png" 
                 alt="GDRF Logo" 
-                className="h-12 w-12 mr-3 rounded-full object-cover"
+                className="h-12 w-12 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
