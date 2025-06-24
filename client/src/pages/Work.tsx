@@ -44,7 +44,7 @@ export default function Work() {
               </div>
               <div className="h-64 lg:h-auto">
                 <img
-                  src="@assets/WhatsApp Image 2025-06-18 at 03.09.06_1750727763799.jpeg"
+                  src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.06_1750727763799.jpeg"
                   alt="GDRF disaster preparedness training with community members"
                   className="w-full h-full object-cover"
                 />
@@ -57,7 +57,7 @@ export default function Work() {
             <div className="grid lg:grid-cols-2 gap-0">
               <div className="h-64 lg:h-auto order-2 lg:order-1">
                 <img
-                  src="@assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg"
+                  src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg"
                   alt="GDRF youth skills development workshop in action"
                   className="w-full h-full object-cover"
                 />
@@ -128,7 +128,7 @@ export default function Work() {
               </div>
               <div className="h-64 lg:h-auto">
                 <img
-                  src="@assets/WhatsApp Image 2025-06-18 at 03.09.03 (2)_1750727763798.jpeg"
+                  src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.03 (2)_1750727763798.jpeg"
                   alt="GDRF community upliftment and clean-up initiative"
                   className="w-full h-full object-cover"
                 />

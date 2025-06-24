@@ -31,8 +31,8 @@ export default function ComputerCentre() {
           
           <div>
             <img
-              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMJA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-              alt="Youth learning computer skills"
+              src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg"
+              alt="GDRF youth computer literacy training session"
               className="rounded-xl shadow-lg w-full"
             />
           </div>

@@ -7,49 +7,49 @@ export default function Gallery() {
   const galleryImages = [
     {
       id: 1,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.00 (2)_1750727671097.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.00 (2)_1750727671097.jpeg",
       title: "Community Engagement Program",
       category: "Community Upliftment",
       description: "GDRF team engaging with community members during outreach program"
     },
     {
       id: 2,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg",
       title: "Youth Workshop Session",
       category: "Skills Development",
       description: "Young people participating in educational workshop activities"
     },
     {
       id: 3,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.03 (2)_1750727763798.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.03 (2)_1750727763798.jpeg",
       title: "Community Clean-up Initiative",
       category: "Community Upliftment",
       description: "Volunteers working together to improve community living environments"
     },
     {
       id: 4,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.05_1750727763799.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.05_1750727763799.jpeg",
       title: "Educational Support Program",
       category: "Skills Development",
       description: "Supporting educational initiatives in local communities"
     },
     {
       id: 5,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.06_1750727763799.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.06_1750727763799.jpeg",
       title: "Disaster Preparedness Training",
       category: "Disaster Preparedness",
       description: "Training community members on disaster response and preparedness"
     },
     {
       id: 6,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.07_1750727763799.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.07_1750727763799.jpeg",
       title: "Community Dialogue Session",
       category: "Community Upliftment",
       description: "Facilitating important conversations within the community"
     },
     {
       id: 7,
-      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.08 (1)_1750727763800.jpeg",
+      src: "/attached_assets/WhatsApp Image 2025-06-18 at 03.09.08 (1)_1750727763800.jpeg",
       title: "Fundraising Campaign Event",
       category: "Fundraising",
       description: "GDRF fundraising event bringing community together for a common cause"

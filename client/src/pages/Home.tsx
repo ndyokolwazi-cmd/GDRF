@@ -84,7 +84,7 @@ export default function Home() {
             {/* Skills Development */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
               <img
-                src="@assets/WhatsApp Image 2025-06-18 at 03.09.05_1750727763799.jpeg"
+                src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.05_1750727763799.jpeg"
                 alt="GDRF educational support and skills development program"
                 className="w-full h-48 object-cover"
               />
@@ -107,7 +107,7 @@ export default function Home() {
             {/* Community Upliftment */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
               <img
-                src="@assets/WhatsApp Image 2025-06-18 at 03.09.00 (2)_1750727671097.jpeg"
+                src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.00 (2)_1750727671097.jpeg"
                 alt="GDRF community engagement and upliftment initiatives"
                 className="w-full h-48 object-cover"
               />
