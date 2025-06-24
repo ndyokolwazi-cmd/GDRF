@@ -84,8 +84,8 @@ export default function Home() {
             {/* Skills Development */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
-                alt="Skills development and training"
+                src="@assets/WhatsApp Image 2025-06-18 at 03.09.05_1750727763799.jpeg"
+                alt="GDRF educational support and skills development program"
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
@@ -107,8 +107,8 @@ export default function Home() {
             {/* Community Upliftment */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
               <img
-                src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
-                alt="Community upliftment programs"
+                src="@assets/WhatsApp Image 2025-06-18 at 03.09.00 (2)_1750727671097.jpeg"
+                alt="GDRF community engagement and upliftment initiatives"
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
