@@ -94,6 +94,10 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Updated impact statistics to reflect actual numbers (400+ students, 10+ emergency responses)
 ✓ Enhanced social media links in footer with proper accessibility and engagement messaging
 ✓ Updated navigation to include Computer Centre as a dedicated page
+✓ Created comprehensive Gallery page with image filtering by categories (Community Upliftment, Skills Development, Disaster Preparedness, Fundraising)
+✓ Replaced generic stock images in "Our Work" page with actual GDRF campaign photos
+✓ Added modal functionality for full-size image viewing in gallery
+✓ Integrated Gallery link in navigation menu and footer
 
 ## Changelog
 

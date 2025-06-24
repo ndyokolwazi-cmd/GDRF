@@ -44,8 +44,8 @@ export default function Work() {
               </div>
               <div className="h-64 lg:h-auto">
                 <img
-                  src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Disaster preparedness and relief efforts"
+                  src="@assets/WhatsApp Image 2025-06-18 at 03.09.06_1750727763799.jpeg"
+                  alt="GDRF disaster preparedness training with community members"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -57,8 +57,8 @@ export default function Work() {
             <div className="grid lg:grid-cols-2 gap-0">
               <div className="h-64 lg:h-auto order-2 lg:order-1">
                 <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Skills development and computer training"
+                  src="@assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg"
+                  alt="GDRF youth skills development workshop in action"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -128,8 +128,8 @@ export default function Work() {
               </div>
               <div className="h-64 lg:h-auto">
                 <img
-                  src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Community upliftment programs"
+                  src="@assets/WhatsApp Image 2025-06-18 at 03.09.03 (2)_1750727763798.jpeg"
+                  alt="GDRF community upliftment and clean-up initiative"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -177,6 +177,20 @@ export default function Work() {
                 Partner With Us <i className="fas fa-arrow-right ml-2"></i>
               </a>
             </div>
+          </div>
+        </div>
+
+        {/* Gallery CTA */}
+        <div className="mt-16 text-center">
+          <div className="bg-gradient-to-r from-primary to-secondary text-white rounded-xl p-8">
+            <h2 className="text-3xl font-inter font-bold mb-4">See More of Our Work</h2>
+            <p className="text-xl opacity-90 mb-6">Explore our gallery to see more images from our campaigns, fundraisers, and community initiatives.</p>
+            <a
+              href="/gallery"
+              className="bg-white text-primary hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-colors inline-flex items-center"
+            >
+              View Gallery <i className="fas fa-images ml-2"></i>
+            </a>
           </div>
         </div>
       </div>

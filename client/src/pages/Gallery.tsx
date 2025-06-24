@@ -1,0 +1,160 @@
+import { useState } from 'react';
+
+export default function Gallery() {
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
+
+  // GDRF campaign and fundraiser images
+  const galleryImages = [
+    {
+      id: 1,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.00 (2)_1750727671097.jpeg",
+      title: "Community Engagement Program",
+      category: "Community Upliftment",
+      description: "GDRF team engaging with community members during outreach program"
+    },
+    {
+      id: 2,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg",
+      title: "Youth Workshop Session",
+      category: "Skills Development",
+      description: "Young people participating in educational workshop activities"
+    },
+    {
+      id: 3,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.03 (2)_1750727763798.jpeg",
+      title: "Community Clean-up Initiative",
+      category: "Community Upliftment",
+      description: "Volunteers working together to improve community living environments"
+    },
+    {
+      id: 4,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.05_1750727763799.jpeg",
+      title: "Educational Support Program",
+      category: "Skills Development",
+      description: "Supporting educational initiatives in local communities"
+    },
+    {
+      id: 5,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.06_1750727763799.jpeg",
+      title: "Disaster Preparedness Training",
+      category: "Disaster Preparedness",
+      description: "Training community members on disaster response and preparedness"
+    },
+    {
+      id: 6,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.07_1750727763799.jpeg",
+      title: "Community Dialogue Session",
+      category: "Community Upliftment",
+      description: "Facilitating important conversations within the community"
+    },
+    {
+      id: 7,
+      src: "@assets/WhatsApp Image 2025-06-18 at 03.09.08 (1)_1750727763800.jpeg",
+      title: "Fundraising Campaign Event",
+      category: "Fundraising",
+      description: "GDRF fundraising event bringing community together for a common cause"
+    }
+  ];
+
+  const categories = ["All", "Community Upliftment", "Skills Development", "Disaster Preparedness", "Fundraising"];
+  const [activeCategory, setActiveCategory] = useState("All");
+
+  const filteredImages = activeCategory === "All" 
+    ? galleryImages 
+    : galleryImages.filter(img => img.category === activeCategory);
+
+  return (
+    <div className="py-20 bg-neutral-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header */}
+        <div className="text-center mb-16">
+          <h1 className="text-4xl font-inter font-bold text-neutral-900 mb-4">Gallery</h1>
+          <p className="text-xl text-neutral-900 max-w-3xl mx-auto">
+            Explore our campaigns, fundraisers, and community initiatives through these moments captured in our journey of empowering communities.
+          </p>
+        </div>
+
+        {/* Category Filter */}
+        <div className="flex flex-wrap justify-center gap-3 mb-12">
+          {categories.map((category) => (
+            <button
+              key={category}
+              onClick={() => setActiveCategory(category)}
+              className={`px-6 py-3 rounded-lg font-semibold transition-colors ${
+                activeCategory === category
+                  ? 'bg-primary text-white'
+                  : 'bg-white text-neutral-900 hover:bg-gray-100'
+              }`}
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+
+        {/* Image Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {filteredImages.map((image) => (
+            <div
+              key={image.id}
+              className="bg-white rounded-xl shadow-md overflow-hidden card-hover cursor-pointer"
+              onClick={() => setSelectedImage(image.src)}
+            >
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={image.src}
+                  alt={image.title}
+                  className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                />
+                <div className="absolute top-4 left-4">
+                  <span className="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">
+                    {image.category}
+                  </span>
+                </div>
+              </div>
+              
+              <div className="p-6">
+                <h3 className="text-xl font-inter font-semibold text-neutral-900 mb-2">
+                  {image.title}
+                </h3>
+                <p className="text-neutral-900 text-sm">
+                  {image.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Empty State */}
+        {filteredImages.length === 0 && (
+          <div className="text-center py-16">
+            <i className="fas fa-images text-4xl text-gray-400 mb-4"></i>
+            <h3 className="text-xl font-semibold text-neutral-900 mb-2">No images found</h3>
+            <p className="text-neutral-900">No images available for the selected category.</p>
+          </div>
+        )}
+
+        {/* Image Modal */}
+        {selectedImage && (
+          <div 
+            className="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 p-4"
+            onClick={() => setSelectedImage(null)}
+          >
+            <div className="relative max-w-4xl max-h-full">
+              <img
+                src={selectedImage}
+                alt="Gallery image"
+                className="max-w-full max-h-full object-contain rounded-lg"
+              />
+              <button
+                onClick={() => setSelectedImage(null)}
+                className="absolute top-4 right-4 bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-2 rounded-full transition-colors"
+              >
+                <i className="fas fa-times text-xl"></i>
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
