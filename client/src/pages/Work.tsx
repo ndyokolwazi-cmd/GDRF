@@ -5,133 +5,91 @@ export default function Work() {
         <div className="text-center mb-16">
           <h1 className="text-4xl font-inter font-bold text-neutral-900 mb-4">Our Work</h1>
           <p className="text-xl text-neutral-900 max-w-3xl mx-auto">
-            We focus on four key areas to create lasting change in communities across South Africa, including our innovative Computer Centre initiative.
+            We focus on three key areas to create lasting change in communities across South Africa.
           </p>
         </div>
 
         <div className="space-y-16">
-          {/* Education Section */}
+          {/* Disaster Preparedness & Relief Section */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="grid lg:grid-cols-2 gap-0">
               <div className="p-8 lg:p-12">
                 <div className="flex items-center mb-6">
-                  <div className="bg-secondary bg-opacity-10 p-4 rounded-lg mr-4">
-                    <i className="fas fa-graduation-cap text-3xl text-secondary"></i>
+                  <div className="bg-primary bg-opacity-10 p-4 rounded-lg mr-4">
+                    <i className="fas fa-shield-alt text-3xl text-primary"></i>
                   </div>
-                  <h2 className="text-3xl font-inter font-bold text-neutral-900">Education</h2>
+                  <h2 className="text-3xl font-inter font-bold text-neutral-900">Disaster Preparedness & Relief</h2>
                 </div>
                 <p className="text-lg text-neutral-900 mb-6">
-                  We believe education is the foundation of community development. Our education programs focus on providing quality learning opportunities, infrastructure development, and support systems that enable children and young adults to reach their full potential.
+                  We focus on proactive disaster preparedness and rapid emergency response to protect communities. Through strategic partnerships and community education, we build resilience before disasters strike.
                 </p>
                 <div className="grid sm:grid-cols-2 gap-4 mb-6">
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Field Trips</h4>
-                    <p className="text-sm text-neutral-900">Educational excursions that broaden horizons and enhance learning experiences.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Bilingual Flyer Distribution</h4>
+                    <p className="text-sm text-neutral-900">Community education through bilingual awareness materials on disaster preparedness.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Scholarships</h4>
-                    <p className="text-sm text-neutral-900">Financial support for deserving students to continue their education.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Strategic Partnerships</h4>
+                    <p className="text-sm text-neutral-900">MOUs with COGTA & Provincial Disaster Centre for coordinated response.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">School Rebuilding</h4>
-                    <p className="text-sm text-neutral-900">Infrastructure development to create safe, modern learning environments.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Emergency Responses</h4>
+                    <p className="text-sm text-neutral-900">Rapid deployment and coordination during disaster events.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Resources</h4>
-                    <p className="text-sm text-neutral-900">Providing books, computers, and educational materials to schools in need.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Community Resilience</h4>
+                    <p className="text-sm text-neutral-900">Building long-term preparedness and response capabilities.</p>
                   </div>
                 </div>
               </div>
               <div className="h-64 lg:h-auto">
                 <img
-                  src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Children in educational program"
+                  src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+                  alt="Disaster preparedness and relief efforts"
                   className="w-full h-full object-cover"
                 />
               </div>
             </div>
           </div>
 
-          {/* Disaster Relief Section */}
+          {/* Skills Development & Training Section */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="grid lg:grid-cols-2 gap-0">
               <div className="h-64 lg:h-auto order-2 lg:order-1">
                 <img
-                  src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Disaster relief emergency response"
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+                  alt="Skills development and computer training"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="p-8 lg:p-12 order-1 lg:order-2">
                 <div className="flex items-center mb-6">
-                  <div className="bg-primary bg-opacity-10 p-4 rounded-lg mr-4">
-                    <i className="fas fa-hands-helping text-3xl text-primary"></i>
-                  </div>
-                  <h2 className="text-3xl font-inter font-bold text-neutral-900">Disaster Relief</h2>
-                </div>
-                <p className="text-lg text-neutral-900 mb-6">
-                  When disaster strikes, we're ready to respond. Our disaster relief programs provide immediate emergency response, coordinated aid distribution, and temporary shelter solutions to help communities recover and rebuild stronger.
-                </p>
-                <div className="grid sm:grid-cols-2 gap-4 mb-6">
-                  <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Emergency Response</h4>
-                    <p className="text-sm text-neutral-900">Rapid deployment teams for immediate disaster response and assessment.</p>
-                  </div>
-                  <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Aid Distribution</h4>
-                    <p className="text-sm text-neutral-900">Coordinated distribution of food, water, medical supplies, and essentials.</p>
-                  </div>
-                  <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Temporary Shelters</h4>
-                    <p className="text-sm text-neutral-900">Safe, dignified housing solutions for displaced families and individuals.</p>
-                  </div>
-                  <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Recovery Support</h4>
-                    <p className="text-sm text-neutral-900">Long-term assistance to help communities rebuild and become more resilient.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Computer Centre Section */}
-          <div className="bg-white rounded-xl shadow-md overflow-hidden">
-            <div className="grid lg:grid-cols-2 gap-0">
-              <div className="p-8 lg:p-12">
-                <div className="flex items-center mb-6">
                   <div className="bg-blue-500 bg-opacity-10 p-4 rounded-lg mr-4">
-                    <i className="fas fa-computer text-3xl text-blue-500"></i>
+                    <i className="fas fa-graduation-cap text-3xl text-blue-500"></i>
                   </div>
-                  <h2 className="text-3xl font-inter font-bold text-neutral-900">Computer Centre</h2>
+                  <h2 className="text-3xl font-inter font-bold text-neutral-900">Skills Development & Training</h2>
                 </div>
                 <p className="text-lg text-neutral-900 mb-6">
-                  Our Computer Centre initiative bridges the digital divide by providing essential computer skills and digital literacy training. This program empowers community members with the technological skills needed for modern employment and entrepreneurship opportunities.
+                  Empowering communities through digital literacy and educational programs that prepare individuals for modern employment opportunities and personal growth.
                 </p>
                 <div className="grid sm:grid-cols-2 gap-4 mb-6">
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Digital Literacy Training</h4>
-                    <p className="text-sm text-neutral-900">Basic computer skills, internet navigation, and digital communication.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Computer Literacy with Olwazini Discovery Centre</h4>
+                    <p className="text-sm text-neutral-900">Basic computer literacy programs in partnership with Olwazini Discovery Centre.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Office Skills Programs</h4>
-                    <p className="text-sm text-neutral-900">Microsoft Office suite, document creation, and data management.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Youth Engagement Events</h4>
+                    <p className="text-sm text-neutral-900">Interactive workshops and activities that engage young people in learning.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Job Preparation</h4>
-                    <p className="text-sm text-neutral-900">CV writing, online job searching, and digital interview skills.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Educational Exhibitions</h4>
+                    <p className="text-sm text-neutral-900">Community exhibitions showcasing educational resources and opportunities.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Youth Programs</h4>
-                    <p className="text-sm text-neutral-900">Coding basics, online learning platforms, and digital entrepreneurship.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Digital Skills Training</h4>
+                    <p className="text-sm text-neutral-900">Comprehensive training programs covering essential digital skills.</p>
                   </div>
                 </div>
-              </div>
-              <div className="h-64 lg:h-auto">
-                <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Computer centre digital literacy training"
-                  className="w-full h-full object-cover"
-                />
               </div>
             </div>
           </div>
@@ -139,14 +97,7 @@ export default function Work() {
           {/* Community Upliftment Section */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="grid lg:grid-cols-2 gap-0">
-              <div className="h-64 lg:h-auto order-2 lg:order-1">
-                <img
-                  src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-                  alt="Community development project"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="p-8 lg:p-12 order-1 lg:order-2">
+              <div className="p-8 lg:p-12">
                 <div className="flex items-center mb-6">
                   <div className="bg-accent bg-opacity-10 p-4 rounded-lg mr-4">
                     <i className="fas fa-users text-3xl text-accent"></i>
@@ -154,26 +105,33 @@ export default function Work() {
                   <h2 className="text-3xl font-inter font-bold text-neutral-900">Community Upliftment</h2>
                 </div>
                 <p className="text-lg text-neutral-900 mb-6">
-                  Sustainable development is at the heart of our community upliftment programs. We work with communities to develop local capacity, create economic opportunities, and build the infrastructure needed for long-term prosperity.
+                  Fostering resilience in vulnerable communities through targeted workshops, dialogues, and engagement programs that address specific community needs and promote social development.
                 </p>
                 <div className="grid sm:grid-cols-2 gap-4 mb-6">
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Livelihood Programs</h4>
-                    <p className="text-sm text-neutral-900">Skills training and micro-enterprise development for sustainable income generation.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Youth Workshops & Hygiene Packs</h4>
+                    <p className="text-sm text-neutral-900">Empowering youth through educational workshops and providing essential hygiene supplies.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Health Facilities</h4>
-                    <p className="text-sm text-neutral-900">Building and supporting clinics and health centers in underserved areas.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Community Clean-ups</h4>
+                    <p className="text-sm text-neutral-900">Organizing community clean-up initiatives to improve living environments.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Skills Empowerment</h4>
-                    <p className="text-sm text-neutral-900">Technical and vocational training programs for youth and adults.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Consent Workshops for Grade 5-7 Girls</h4>
+                    <p className="text-sm text-neutral-900">Age-appropriate education on personal safety and consent for young girls.</p>
                   </div>
                   <div className="bg-neutral-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-neutral-900 mb-2">Infrastructure Development</h4>
-                    <p className="text-sm text-neutral-900">Water systems, roads, and community facilities that support growth.</p>
+                    <h4 className="font-semibold text-neutral-900 mb-2">Dialogues at NMCSM & G20 DRR</h4>
+                    <p className="text-sm text-neutral-900">Facilitating important conversations at Nelson Mandela Capture Site Museum and G20 DRR participation.</p>
                   </div>
                 </div>
+              </div>
+              <div className="h-64 lg:h-auto">
+                <img
+                  src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+                  alt="Community upliftment programs"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>

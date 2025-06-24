@@ -10,6 +10,7 @@ import About from "@/pages/About";
 import Work from "@/pages/Work";
 import Blog from "@/pages/Blog";
 import Contact from "@/pages/Contact";
+import ComputerCentre from "@/pages/ComputerCentre";
 
 function Router() {
   return (
@@ -18,6 +19,7 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />
         <Route path="/work" component={Work} />
+        <Route path="/computer-centre" component={ComputerCentre} />
         <Route path="/blog" component={Blog} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />

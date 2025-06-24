@@ -6,10 +6,13 @@ export default function About() {
           <div>
             <h1 className="text-4xl font-inter font-bold text-neutral-900 mb-6">About GDRF</h1>
             <p className="text-lg text-neutral-900 mb-6">
-              Global Disaster Relief Foundation (GDRF) is a nonprofit company registered in South Africa under Section 18A of the Income Tax Act. Our mission is to educate, uplift, and provide emergency relief to communities in need.
+              Global Disaster Relief Foundation (GDRF) is a Section 18A non-profit company registered in South Africa. We are inspired by Nelson Mandela's profound words:
             </p>
+            <blockquote className="text-xl italic text-primary font-medium mb-6 pl-4 border-l-4 border-primary">
+              "Education is the most powerful weapon which you can use to change the world."
+            </blockquote>
             <p className="text-lg text-neutral-900 mb-6">
-              As a Non-profit Company (NPC) with legal personality and perpetual succession, we are committed to transparent, accountable operations that maximize impact for the communities we serve.
+              Our values of compassion, integrity, sustainable development, and Ubuntu guide everything we do. We collaborate with institutions like the Nelson Mandela Capture Site Museum to create meaningful impact in our communities.
             </p>
             
             <div className="bg-neutral-50 p-6 rounded-lg">
@@ -63,21 +66,13 @@ export default function About() {
         <div className="mt-20">
           <div className="bg-gradient-to-r from-primary to-secondary text-white p-8 rounded-xl">
             <h3 className="text-2xl font-inter font-semibold mb-6 text-center">Our Impact</h3>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div className="grid grid-cols-2 gap-8 text-center">
               <div>
-                <div className="text-3xl font-bold mb-2">1,200+</div>
-                <div className="text-sm opacity-90">Lives Touched</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold mb-2">25</div>
-                <div className="text-sm opacity-90">Communities Served</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold mb-2">150+</div>
+                <div className="text-3xl font-bold mb-2">400+</div>
                 <div className="text-sm opacity-90">Students Supported</div>
               </div>
               <div>
-                <div className="text-3xl font-bold mb-2">50+</div>
+                <div className="text-3xl font-bold mb-2">10+</div>
                 <div className="text-sm opacity-90">Emergency Responses</div>
               </div>
             </div>
