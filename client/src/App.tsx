@@ -12,6 +12,7 @@ import Blog from "@/pages/Blog";
 import Contact from "@/pages/Contact";
 import ComputerCentre from "@/pages/ComputerCentre";
 import Gallery from "@/pages/Gallery";
+import Archives from "@/pages/Archives";
 
 function Router() {
   return (
@@ -23,6 +24,7 @@ function Router() {
         <Route path="/computer-centre" component={ComputerCentre} />
         <Route path="/gallery" component={Gallery} />
         <Route path="/blog" component={Blog} />
+        <Route path="/archives" component={Archives} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />
       </Switch>

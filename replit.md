@@ -98,6 +98,9 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Replaced generic stock images in "Our Work" page with actual GDRF campaign photos
 ✓ Added modal functionality for full-size image viewing in gallery
 ✓ Integrated Gallery link in navigation menu and footer
+✓ Created dedicated Archives page for storing newsletters, reports, and historical documents
+✓ Added Archives tab to main navigation and footer links
+✓ Implemented search and filter functionality for archive documents
 
 ## Changelog
 

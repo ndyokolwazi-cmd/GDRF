@@ -12,6 +12,7 @@ export default function Navigation() {
     { href: "/computer-centre", label: "Computer Centre" },
     { href: "/gallery", label: "Gallery" },
     { href: "/blog", label: "News" },
+    { href: "/archives", label: "Archives" },
     { href: "/contact", label: "Contact" },
   ];
 
