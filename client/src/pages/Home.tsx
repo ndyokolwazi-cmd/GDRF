@@ -2,6 +2,8 @@ import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
 import type { BlogPost } from "@shared/schema";
 
+import WhatsApp_Image_2025_08_19_at_11_53_07 from "@assets/WhatsApp Image 2025-08-19 at 11.53.07.jpeg";
+
 export default function Home() {
   const { data: featuredPost } = useQuery<BlogPost>({
     queryKey: ["/api/blog/featured"],
@@ -48,7 +50,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Focus Areas Section */}
       <section className="py-20 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -61,7 +62,7 @@ export default function Home() {
             {/* Disaster Preparedness */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden card-hover">
               <img
-                src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
+                src={WhatsApp_Image_2025_08_19_at_11_53_07}
                 alt="Disaster preparedness and relief"
                 className="w-full h-48 object-cover"
               />
@@ -129,7 +130,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Featured Sections */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -179,7 +179,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Get Involved Section */}
       <section className="py-20 bg-gradient-to-r from-primary to-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -253,7 +252,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Featured Blog Post Section */}
       {featuredPost && (
         <section className="py-20 bg-neutral-50">
