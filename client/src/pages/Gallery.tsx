@@ -53,6 +53,69 @@ export default function Gallery() {
       title: "Fundraising Campaign Event",
       category: "Fundraising",
       description: "GDRF fundraising event bringing community together for a common cause"
+    },
+    {
+      id: 8,
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.24_1755604479590.jpeg",
+      title: "Community Fundraising Initiative",
+      category: "Fundraising",
+      description: "Recent fundraising activities supporting GDRF community programs"
+    },
+    {
+      id: 9,
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.25_1755604479590.jpeg",
+      title: "Fundraising Team in Action",
+      category: "Fundraising",
+      description: "GDRF team working together during fundraising activities"
+    },
+    {
+      id: 10,
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.27_1755604479591.jpeg",
+      title: "Community Support Event",
+      category: "Fundraising",
+      description: "Community members participating in GDRF fundraising efforts"
+    },
+    {
+      id: 11,
+      src: "/attached_assets/WhatsApp Image 2025-08-19 .at 13.48.28_1755604479581.jpeg",
+      title: "Fundraising Outreach Program",
+      category: "Fundraising",
+      description: "Reaching out to community for fundraising support and awareness"
+    },
+    {
+      id: 12,
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.28_1755604479592.jpeg",
+      title: "Fundraising Activities",
+      category: "Fundraising",
+      description: "Various fundraising activities organized by GDRF team"
+    },
+    {
+      id: 13,
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.29_1755604479592.jpeg",
+      title: "Community Fundraising Event",
+      category: "Fundraising",
+      description: "Large community gathering for GDRF fundraising initiatives"
+    },
+    {
+      id: 14,
+      src: "/attached_assets/WhatsApp. Image 2025-08-19 at 13.48.29_1755604479597.jpeg",
+      title: "Fundraising Campaign Success",
+      category: "Fundraising",
+      description: "Celebrating successful fundraising campaign outcomes"
+    },
+    {
+      id: 15,
+      src: "/attached_assets/WhatsApp Image 2025-08-19: at 13.48.30_1755604479593.jpeg",
+      title: "Community Partnership Event",
+      category: "Fundraising",
+      description: "Building partnerships through community fundraising events"
+    },
+    {
+      id: 16,
+      src: "/attached_assets/WhatsApp Imxage 2025-08-19 at 13.48.30_1755604479595.jpeg",
+      title: "Fundraising Team Collaboration",
+      category: "Fundraising",
+      description: "GDRF team collaborating on fundraising strategies and implementation"
     }
   ];
 
