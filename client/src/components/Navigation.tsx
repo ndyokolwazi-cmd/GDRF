@@ -25,13 +25,13 @@ export default function Navigation() {
   return (
     <header className="bg-white shadow-sm sticky top-0 z-50">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20">
           <div className="flex items-center">
             <Link href="/" className="flex-shrink-0 flex items-center">
               <img 
                 src="/src/assets/gdrf-new-logo.png" 
                 alt="GDRF Logo" 
-                className="h-12 w-12 mr-3 object-contain"
+                className="h-16 w-16 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
