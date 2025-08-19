@@ -29,12 +29,27 @@ export default function ComputerCentre() {
             </div>
           </div>
           
-          <div>
-            <img
-              src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg"
-              alt="GDRF youth computer literacy training session"
-              className="rounded-xl shadow-lg w-full"
-            />
+          <div className="relative">
+            <div className="relative overflow-hidden rounded-xl shadow-lg">
+              <img
+                src="/attached_assets/generated_images/Modern_computer_training_center_7a1c476c.png"
+                alt="GDRF Computer Centre - Under Construction"
+                className="w-full h-auto"
+              />
+              {/* Dark overlay */}
+              <div className="absolute inset-0 bg-black bg-opacity-60 rounded-xl"></div>
+              
+              {/* Under Construction Banner */}
+              <div className="absolute inset-0 flex items-center justify-center">
+                <div className="bg-yellow-400 text-black px-8 py-4 transform -rotate-12 shadow-xl">
+                  <div className="text-center">
+                    <i className="fas fa-hard-hat text-2xl mb-2 block"></i>
+                    <h3 className="text-xl font-bold uppercase tracking-wider">Under Construction</h3>
+                    <p className="text-sm font-medium mt-1">Coming Soon</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
