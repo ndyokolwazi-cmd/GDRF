@@ -56,66 +56,73 @@ export default function Gallery() {
     },
     {
       id: 8,
-      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.24_1755604479590.jpeg",
-      title: "Community Fundraising Initiative",
+      src: "/attached_assets/Charity Golf Day 2024_1755604886138.jpeg",
+      title: "Charity Golf Day 2024",
       category: "Fundraising",
-      description: "Recent fundraising activities supporting GDRF community programs"
+      description: "Official banner and branding for GDRF's Charity Golf Day 2024 fundraising event"
     },
     {
       id: 9,
-      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.25_1755604479590.jpeg",
-      title: "Fundraising Team in Action",
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.24_1755604479590.jpeg",
+      title: "Charity Golf Day 2024 - Event Activities",
       category: "Fundraising",
-      description: "GDRF team working together during fundraising activities"
+      description: "Participants enjoying activities during GDRF's Charity Golf Day 2024"
     },
     {
       id: 10,
-      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.27_1755604479591.jpeg",
-      title: "Community Support Event",
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.25_1755604479590.jpeg",
+      title: "Charity Golf Day 2024 - Team Participation",
       category: "Fundraising",
-      description: "Community members participating in GDRF fundraising efforts"
+      description: "Teams participating in the Charity Golf Day 2024 fundraising event"
     },
     {
       id: 11,
-      src: "/attached_assets/WhatsApp Image 2025-08-19 .at 13.48.28_1755604479581.jpeg",
-      title: "Fundraising Outreach Program",
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.27_1755604479591.jpeg",
+      title: "Charity Golf Day 2024 - Community Gathering",
       category: "Fundraising",
-      description: "Reaching out to community for fundraising support and awareness"
+      description: "Community members gathered for the Charity Golf Day 2024 event"
     },
     {
       id: 12,
-      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.28_1755604479592.jpeg",
-      title: "Fundraising Activities",
+      src: "/attached_assets/WhatsApp Image 2025-08-19 .at 13.48.28_1755604479581.jpeg",
+      title: "Charity Golf Day 2024 - Event Coordination",
       category: "Fundraising",
-      description: "Various fundraising activities organized by GDRF team"
+      description: "Event coordination and setup for Charity Golf Day 2024"
     },
     {
       id: 13,
-      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.29_1755604479592.jpeg",
-      title: "Community Fundraising Event",
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.28_1755604479592.jpeg",
+      title: "Charity Golf Day 2024 - Participants",
       category: "Fundraising",
-      description: "Large community gathering for GDRF fundraising initiatives"
+      description: "Participants at the Charity Golf Day 2024 fundraising event"
     },
     {
       id: 14,
-      src: "/attached_assets/WhatsApp. Image 2025-08-19 at 13.48.29_1755604479597.jpeg",
-      title: "Fundraising Campaign Success",
+      src: "/attached_assets/WhatsApp Image 2025-08-19 at 13.48.29_1755604479592.jpeg",
+      title: "Charity Golf Day 2024 - Main Event",
       category: "Fundraising",
-      description: "Celebrating successful fundraising campaign outcomes"
+      description: "Main activities during the Charity Golf Day 2024 event"
     },
     {
       id: 15,
-      src: "/attached_assets/WhatsApp Image 2025-08-19: at 13.48.30_1755604479593.jpeg",
-      title: "Community Partnership Event",
+      src: "/attached_assets/WhatsApp. Image 2025-08-19 at 13.48.29_1755604479597.jpeg",
+      title: "Charity Golf Day 2024 - Success Celebration",
       category: "Fundraising",
-      description: "Building partnerships through community fundraising events"
+      description: "Celebrating the success of Charity Golf Day 2024 fundraising event"
     },
     {
       id: 16,
-      src: "/attached_assets/WhatsApp Imxage 2025-08-19 at 13.48.30_1755604479595.jpeg",
-      title: "Fundraising Team Collaboration",
+      src: "/attached_assets/WhatsApp Image 2025-08-19: at 13.48.30_1755604479593.jpeg",
+      title: "Charity Golf Day 2024 - Community Support",
       category: "Fundraising",
-      description: "GDRF team collaborating on fundraising strategies and implementation"
+      description: "Community support and partnerships at Charity Golf Day 2024"
+    },
+    {
+      id: 17,
+      src: "/attached_assets/WhatsApp Imxage 2025-08-19 at 13.48.30_1755604479595.jpeg",
+      title: "Charity Golf Day 2024 - Team Collaboration",
+      category: "Fundraising",
+      description: "Team collaboration during the Charity Golf Day 2024 event"
     }
   ];
 
