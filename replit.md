@@ -101,6 +101,7 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Created dedicated Archives page for storing newsletters, reports, and historical documents
 ✓ Added Archives tab to main navigation and footer links
 ✓ Implemented search and filter functionality for archive documents
+✓ Added July 2025 newsletter content to News section covering fire incident and Mandela Month activities
 
 ## Changelog
 
