@@ -55,12 +55,27 @@ export default function Work() {
           {/* Skills Development & Training Section */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="grid lg:grid-cols-2 gap-0">
-              <div className="h-64 lg:h-auto order-2 lg:order-1">
-                <img
-                  src="/attached_assets/WhatsApp Image 2025-06-18 at 03.09.02 (1)_1750727763798.jpeg"
-                  alt="GDRF youth skills development workshop in action"
-                  className="w-full h-full object-cover"
-                />
+              <div className="h-64 lg:h-auto order-2 lg:order-1 relative">
+                <div className="relative overflow-hidden h-full">
+                  <img
+                    src="/attached_assets/generated_images/Modern_computer_training_center_7a1c476c.png"
+                    alt="GDRF Computer Centre - Under Construction"
+                    className="w-full h-full object-cover"
+                  />
+                  {/* Dark overlay */}
+                  <div className="absolute inset-0 bg-black bg-opacity-60"></div>
+                  
+                  {/* Under Construction Banner */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="bg-yellow-400 text-black px-6 py-3 transform -rotate-12 shadow-xl">
+                      <div className="text-center">
+                        <i className="fas fa-hard-hat text-lg mb-1 block"></i>
+                        <h3 className="text-md font-bold uppercase tracking-wider">Under Construction</h3>
+                        <p className="text-xs font-medium mt-1">Coming Soon</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
               <div className="p-8 lg:p-12 order-1 lg:order-2">
                 <div className="flex items-center mb-6">
