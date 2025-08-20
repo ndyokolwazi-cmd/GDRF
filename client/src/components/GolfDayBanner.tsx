@@ -27,15 +27,7 @@ export default function GolfDayBanner() {
   return (
     <div className="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-75 flex items-center justify-center p-4">
       <div className="bg-white rounded-lg shadow-2xl max-w-4xl w-full relative overflow-hidden">
-        <button
-          onClick={handleDismiss}
-          className="absolute top-2 right-2 z-10 bg-red-500 hover:bg-red-600 text-white rounded-full p-2 shadow-lg transition-colors border-2 border-white"
-          aria-label="Close banner"
-        >
-          <X className="w-6 h-6" />
-        </button>
-        
-        <div className="grid md:grid-cols-2 gap-6 p-6">
+        <div className="grid md:grid-cols-2 gap-6 p-6 relative">
           {/* Golf Day Advertisement */}
           <div className="space-y-4">
             <img
@@ -72,6 +64,15 @@ export default function GolfDayBanner() {
               <p className="mt-2 text-xs">Please reference your payment</p>
             </div>
           </div>
+          
+          {/* Close button positioned at bottom-right of content */}
+          <button
+            onClick={handleDismiss}
+            className="absolute bottom-4 right-4 bg-red-500 hover:bg-red-600 text-white rounded-full p-3 shadow-lg transition-colors border-2 border-white z-10"
+            aria-label="Close banner"
+          >
+            <X className="w-6 h-6" />
+          </button>
         </div>
       </div>
     </div>
