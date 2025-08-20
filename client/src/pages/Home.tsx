@@ -4,6 +4,8 @@ import type { BlogPost } from "@shared/schema";
 
 import WhatsApp_Image_2025_08_19_at_11_53_07 from "@assets/WhatsApp Image 2025-08-19 at 11.53.07.jpeg";
 
+import WhatsApp_Image_2025_08_20_at_12_18_35 from "@assets/WhatsApp Image 2025-08-20 at 12.18.35.jpeg";
+
 export default function Home() {
   const { data: featuredPost } = useQuery<BlogPost>({
     queryKey: ["/api/blog/featured"],
@@ -264,7 +266,7 @@ export default function Home() {
             <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
               {featuredPost.imageUrl && (
                 <img
-                  src={featuredPost.imageUrl}
+                  src={WhatsApp_Image_2025_08_20_at_12_18_35}
                   alt={featuredPost.title}
                   className="w-full h-64 object-cover"
                 />
