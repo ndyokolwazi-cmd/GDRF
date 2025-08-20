@@ -104,6 +104,8 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Added July 2025 newsletter content to News section covering fire incident and Mandela Month activities
 ✓ Added 10 new fundraising images to Gallery from Charity Golf Day 2024 event
 ✓ Organized all golf day photos under unified "Charity Golf Day 2024" naming convention
+✓ Added 5 Nelson Mandela Day 2025 images showcasing July 18th partnership with Mandela Capture Site
+✓ Documented educational programs, school learner participation, and community garden initiatives
 
 ## Changelog
 

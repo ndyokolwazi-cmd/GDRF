@@ -123,6 +123,41 @@ export default function Gallery() {
       title: "Charity Golf Day 2024 - Team Collaboration",
       category: "Fundraising",
       description: "Team collaboration during the Charity Golf Day 2024 event"
+    },
+    {
+      id: 18,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.08.59_1755685314966.jpeg",
+      title: "Nelson Mandela Day 2025 - Capture Site Partnership",
+      category: "Community Upliftment",
+      description: "GDRF partnership with Nelson Mandela Capture Site on July 18th Mandela Day"
+    },
+    {
+      id: 19,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.09.00_1755685314969.jpeg",
+      title: "Nelson Mandela Day 2025 - Educational Program",
+      category: "Community Upliftment",
+      description: "Interactive educational program about Nelson Mandela's legacy and Ubuntu values"
+    },
+    {
+      id: 20,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.09.00 (1)_1755685314968.jpeg",
+      title: "Nelson Mandela Day 2025 - School Learners",
+      category: "Community Upliftment",
+      description: "Learners from Asithuthuke and Shea O'Connor Combined Schools participating in Mandela Day"
+    },
+    {
+      id: 21,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.09.01_1755685314970.jpeg",
+      title: "Nelson Mandela Day 2025 - Community Garden",
+      category: "Community Upliftment",
+      description: "Planting vegetable garden as tribute to Mandela's sustainability values"
+    },
+    {
+      id: 22,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.09.02 (1)_1755685314970.jpeg",
+      title: "Nelson Mandela Day 2025 - Democracy Discussion",
+      category: "Community Upliftment",
+      description: "Youth engaging in discussions about democracy and Ubuntu principles"
     }
   ];
 
