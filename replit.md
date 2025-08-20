@@ -108,6 +108,9 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Documented educational programs, school learner participation, and community garden initiatives
 ✓ Added 3 additional Nelson Mandela Day images from July 19th Owethu Waste Group partnership
 ✓ Featured Ekujabuleni Children's Home donation and snack pack distribution activities
+✓ Created promotional banner system for October 3rd Golf Day with dismissible overlay
+✓ Integrated SnapScan QR code for donations and banking details on Contact page
+✓ Added Golf Day inquiry option to contact form for event registration
 
 ## Changelog
 

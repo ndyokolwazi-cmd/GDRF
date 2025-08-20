@@ -123,6 +123,7 @@ export default function Contact() {
                         </FormControl>
                         <SelectContent>
                           <SelectItem value="General Inquiry">General Inquiry</SelectItem>
+                          <SelectItem value="Golf Day 2025 - October 3rd">Golf Day 2025 - October 3rd</SelectItem>
                           <SelectItem value="CSI Partnership">CSI Partnership</SelectItem>
                           <SelectItem value="Corporate Partnership">Corporate Partnership</SelectItem>
                           <SelectItem value="Computer Centre Support">Computer Centre Support</SelectItem>
@@ -218,6 +219,27 @@ export default function Contact() {
                 <i className="fab fa-instagram text-pink-500 mr-2"></i>@GDRF_KZN<br />
                 <i className="fab fa-facebook text-blue-600 mr-2"></i>Global Disaster Relief Foundation NPC
               </p>
+            </div>
+
+            {/* Donation Information */}
+            <div className="bg-green-50 p-6 rounded-xl mb-8">
+              <h3 className="text-xl font-inter font-semibold text-neutral-900 mb-4">Support Our Work</h3>
+              <div className="grid md:grid-cols-2 gap-4 items-center">
+                <div>
+                  <h4 className="font-semibold text-neutral-900 mb-2">Banking Details</h4>
+                  <p className="text-sm text-neutral-700 mb-1"><strong>Bank:</strong> FNB</p>
+                  <p className="text-sm text-neutral-700 mb-1"><strong>Account:</strong> 63109116459</p>
+                  <p className="text-xs text-neutral-600 mt-2">Please reference your payment for tracking</p>
+                </div>
+                <div className="text-center">
+                  <img
+                    src="/attached_assets/SnapCode_peav-9Cg_1755685708178.png"
+                    alt="SnapScan QR Code for GDRF Donations"
+                    className="w-32 h-auto rounded-lg shadow-sm mx-auto mb-2"
+                  />
+                  <p className="text-xs text-neutral-600">Scan to donate via SnapScan</p>
+                </div>
+              </div>
             </div>
 
             {/* CSI Partnership Information */}
