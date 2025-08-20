@@ -158,6 +158,27 @@ export default function Gallery() {
       title: "Nelson Mandela Day 2025 - Democracy Discussion",
       category: "Community Upliftment",
       description: "Youth engaging in discussions about democracy and Ubuntu principles"
+    },
+    {
+      id: 23,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.17.11_1755685423415.jpeg",
+      title: "Nelson Mandela Day 2025 - Owethu Waste Group Partnership",
+      category: "Community Upliftment",
+      description: "July 19th partnership with Owethu Waste Group for Ekujabuleni Children's Home donation"
+    },
+    {
+      id: 24,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.17.11 (1)_1755685423411.jpeg",
+      title: "Nelson Mandela Day 2025 - Snack Pack Distribution",
+      category: "Community Upliftment",
+      description: "Preparing and distributing 80 snack packs for Ekujabuleni Children's Home"
+    },
+    {
+      id: 25,
+      src: "/attached_assets/WhatsApp Image 2025-08-20 at 12.17.12_1755685423415.jpeg",
+      title: "Nelson Mandela Day 2025 - Community Outreach",
+      category: "Community Upliftment",
+      description: "GDRF team continuing Mandela Month outreach despite challenges from recent fire"
     }
   ];
 
