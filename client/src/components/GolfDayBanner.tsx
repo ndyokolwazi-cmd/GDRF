@@ -29,10 +29,10 @@ export default function GolfDayBanner() {
       <div className="bg-white rounded-lg shadow-2xl max-w-4xl w-full relative overflow-hidden">
         <button
           onClick={handleDismiss}
-          className="absolute top-4 right-4 z-10 bg-white rounded-full p-2 shadow-lg hover:bg-gray-100 transition-colors"
+          className="absolute top-2 right-2 z-10 bg-red-500 hover:bg-red-600 text-white rounded-full p-2 shadow-lg transition-colors border-2 border-white"
           aria-label="Close banner"
         >
-          <X className="w-5 h-5 text-gray-600" />
+          <X className="w-6 h-6" />
         </button>
         
         <div className="grid md:grid-cols-2 gap-6 p-6">
