@@ -1,3 +1,4 @@
+import WhatsApp_Image_2025_08_20_at_12_47_21 from "@assets/WhatsApp Image 2025-08-20 at 12.47.21.jpeg";
 export default function About() {
   return (
     <div className="py-20 bg-white">
@@ -27,7 +28,7 @@ export default function About() {
           
           <div>
             <img
-              src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+              src={WhatsApp_Image_2025_08_20_at_12_47_21}
               alt="GDRF team members collaborating"
               className="rounded-xl shadow-lg w-full"
             />
