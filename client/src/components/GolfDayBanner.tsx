@@ -25,19 +25,28 @@ export default function GolfDayBanner() {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-75 flex items-center justify-center p-4">
-      <div className="bg-white rounded-lg shadow-2xl max-w-4xl w-full relative overflow-hidden">
-        <div className="grid md:grid-cols-2 gap-6 p-6 relative">
+    <div className="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-75 flex items-center justify-center p-2 sm:p-4 max-h-screen overflow-y-auto">
+      <div className="bg-white rounded-lg shadow-2xl max-w-4xl w-full relative overflow-hidden my-2 max-h-[90vh] overflow-y-auto">
+        {/* Close button positioned at top-right for mobile visibility */}
+        <button
+          onClick={handleDismiss}
+          className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-red-500 hover:bg-red-600 text-white rounded-full p-2 sm:p-3 shadow-lg transition-colors border-2 border-white z-10"
+          aria-label="Close banner"
+        >
+          <X className="w-4 h-4 sm:w-6 sm:h-6" />
+        </button>
+        
+        <div className="grid md:grid-cols-2 gap-4 sm:gap-6 p-4 sm:p-6 pt-12 sm:pt-6">
           {/* Golf Day Advertisement */}
-          <div className="space-y-4">
+          <div className="space-y-3 sm:space-y-4">
             <img
               src="/attached_assets/GDRF GOLF DAY Advert_1755685572302.jpeg"
               alt="GDRF Golf Day 2025 - October 3rd"
-              className="w-full h-auto rounded-lg shadow-md"
+              className="w-full h-auto rounded-lg shadow-md max-h-48 sm:max-h-none object-contain"
             />
             <div className="text-center">
               <Link href="/contact">
-                <button className="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-flex items-center gap-2">
+                <button className="bg-primary text-white px-4 sm:px-8 py-2 sm:py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-flex items-center gap-2 text-sm sm:text-base">
                   Get Involved
                   <i className="fas fa-arrow-right"></i>
                 </button>
@@ -46,33 +55,24 @@ export default function GolfDayBanner() {
           </div>
 
           {/* SnapScan QR Code for Donations */}
-          <div className="flex flex-col items-center justify-center space-y-4">
-            <h3 className="text-2xl font-inter font-bold text-neutral-900 text-center">
+          <div className="flex flex-col items-center justify-center space-y-3 sm:space-y-4">
+            <h3 className="text-lg sm:text-2xl font-inter font-bold text-neutral-900 text-center">
               Support GDRF
             </h3>
-            <p className="text-neutral-700 text-center max-w-sm">
+            <p className="text-neutral-700 text-center max-w-sm text-sm sm:text-base px-2">
               Scan here to make a donation or payment. Please reference your payment for tracking.
             </p>
             <img
               src="/attached_assets/SnapCode_peav-9Cg_1755685708178.png"
               alt="GDRF SnapScan QR Code for Donations"
-              className="w-64 h-auto rounded-lg shadow-md"
+              className="w-40 sm:w-64 h-auto rounded-lg shadow-md"
             />
-            <div className="text-center text-sm text-neutral-600 bg-gray-50 p-3 rounded-lg">
+            <div className="text-center text-xs sm:text-sm text-neutral-600 bg-gray-50 p-2 sm:p-3 rounded-lg">
               <p><strong>Banking Details:</strong></p>
               <p>FNB Account: 63109116459</p>
-              <p className="mt-2 text-xs">Please reference your payment</p>
+              <p className="mt-1 sm:mt-2 text-xs">Please reference your payment</p>
             </div>
           </div>
-          
-          {/* Close button positioned at bottom-right of content */}
-          <button
-            onClick={handleDismiss}
-            className="absolute bottom-4 right-4 bg-red-500 hover:bg-red-600 text-white rounded-full p-3 shadow-lg transition-colors border-2 border-white z-10"
-            aria-label="Close banner"
-          >
-            <X className="w-6 h-6" />
-          </button>
         </div>
       </div>
     </div>
