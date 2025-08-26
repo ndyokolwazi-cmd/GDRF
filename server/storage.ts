@@ -1,6 +1,6 @@
 import { users, contactMessages, blogPosts, type User, type InsertUser, type ContactMessage, type InsertContactMessage, type BlogPost, type InsertBlogPost } from "@shared/schema";
 import { db } from "./db";
-import { eq } from "drizzle-orm";
+import { eq, desc } from "drizzle-orm";
 
 export interface IStorage {
   getUser(id: number): Promise<User | undefined>;
@@ -55,7 +55,7 @@ export class DatabaseStorage implements IStorage {
       .select()
       .from(blogPosts)
       .where(eq(blogPosts.published, true))
-      .orderBy(blogPosts.createdAt);
+      .orderBy(desc(blogPosts.createdAt));
   }
 
   async getFeaturedBlogPost(): Promise<BlogPost | undefined> {
