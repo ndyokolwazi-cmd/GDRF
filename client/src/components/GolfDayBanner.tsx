@@ -25,20 +25,21 @@ export default function GolfDayBanner() {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed top-0 left-0 right-0 bottom-0 z-50 bg-black bg-opacity-75 flex items-start justify-center p-2 sm:p-4 overflow-y-auto">
-      <div className="bg-white rounded-lg shadow-2xl max-w-4xl w-full relative my-4 sm:my-8">
+    <div className="fixed top-16 left-0 right-0 bottom-0 z-40 bg-black bg-opacity-75 flex items-start justify-center p-2 sm:p-4 overflow-y-auto">
+      <div className="bg-white rounded-lg shadow-2xl max-w-4xl w-full relative my-2 sm:my-4">
         {/* Close button - Always visible at top */}
-        <div className="sticky top-0 z-20 flex justify-end p-2 bg-white rounded-t-lg">
+        <div className="flex justify-end p-3 bg-white rounded-t-lg border-b border-gray-200">
           <button
             onClick={handleDismiss}
-            className="bg-red-500 hover:bg-red-600 text-white rounded-full p-3 shadow-lg transition-colors border-2 border-white"
+            className="bg-red-500 hover:bg-red-600 text-white rounded-full p-3 shadow-lg transition-colors border-2 border-white flex items-center justify-center"
             aria-label="Close banner"
+            title="Close banner"
           >
-            <X className="w-5 h-5" />
+            <X className="w-6 h-6" />
           </button>
         </div>
         
-        <div className="grid md:grid-cols-2 gap-4 sm:gap-6 px-4 sm:px-6 pb-6 -mt-2">
+        <div className="grid md:grid-cols-2 gap-4 sm:gap-6 p-4 sm:p-6">
           {/* Golf Day Advertisement */}
           <div className="space-y-3 sm:space-y-4">
             <img
