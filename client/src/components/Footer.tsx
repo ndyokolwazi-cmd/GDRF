@@ -1,3 +1,5 @@
+import gdrfLogo from "../assets/gdrf-new-logo.png";
+
 export default function Footer() {
   return (
     <footer className="bg-neutral-900 text-white py-12">
@@ -6,7 +8,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center mb-4">
               <img 
-                src="/src/assets/gdrf-new-logo.png" 
+                src={gdrfLogo} 
                 alt="GDRF Logo" 
                 className="h-16 w-16 mr-3 object-contain"
                 onError={(e) => {

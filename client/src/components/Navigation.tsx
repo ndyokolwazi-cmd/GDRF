@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
+import gdrfLogo from "../assets/gdrf-new-logo.png";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -29,7 +30,7 @@ export default function Navigation() {
           <div className="flex items-center">
             <Link href="/" className="flex-shrink-0 flex items-center">
               <img 
-                src="/src/assets/gdrf-new-logo.png" 
+                src={gdrfLogo} 
                 alt="GDRF Logo" 
                 className="h-16 w-16 mr-3 object-contain"
                 onError={(e) => {
