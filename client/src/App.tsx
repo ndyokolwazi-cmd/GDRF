@@ -13,7 +13,6 @@ import Contact from "@/pages/Contact";
 import ComputerCentre from "@/pages/ComputerCentre";
 import Gallery from "@/pages/Gallery";
 import Archives from "@/pages/Archives";
-import GolfDayBanner from "@/components/GolfDayBanner";
 
 function Router() {
   return (
@@ -38,7 +37,6 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        <GolfDayBanner />
         <Router />
       </TooltipProvider>
     </QueryClientProvider>
