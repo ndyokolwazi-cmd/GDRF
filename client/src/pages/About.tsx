@@ -204,32 +204,21 @@ export default function About() {
         {/* Trust & Transparency */}
         <div className="bg-neutral-50 rounded-xl p-8 mb-20">
           <h2 className="text-3xl font-inter font-bold text-neutral-900 mb-6 text-center">Trust & Transparency</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div>
-              <h3 className="text-xl font-semibold text-neutral-900 mb-4">Registration Details</h3>
-              <div className="space-y-3 text-neutral-700">
-                <p><strong>Registration Name:</strong> Global Disaster Relief Foundation NPC</p>
-                <p><strong>Registration Number:</strong> 2020/456789/08</p>
-                <p><strong>PBO Number:</strong> 930012345</p>
-                <p><strong>Section 18A Status:</strong> Approved Tax-Exempt Organization</p>
-              </div>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold text-neutral-900 mb-4">Contact Details</h3>
-              <div className="space-y-3 text-neutral-700">
-                <p className="flex items-center">
-                  <i className="fas fa-map-marker-alt text-primary mr-2"></i>
-                  23 Morling Street, Howick, KwaZulu-Natal
-                </p>
-                <p className="flex items-center">
-                  <i className="fas fa-phone text-primary mr-2"></i>
-                  033 004 0058
-                </p>
-                <p className="flex items-center">
-                  <i className="fas fa-envelope text-primary mr-2"></i>
-                  office@gdrf.co.za
-                </p>
-              </div>
+          <div className="max-w-2xl mx-auto">
+            <h3 className="text-xl font-semibold text-neutral-900 mb-4">Contact Details</h3>
+            <div className="space-y-3 text-neutral-700">
+              <p className="flex items-center">
+                <i className="fas fa-map-marker-alt text-primary mr-2"></i>
+                23 Morling Street, Howick, KwaZulu-Natal
+              </p>
+              <p className="flex items-center">
+                <i className="fas fa-phone text-primary mr-2"></i>
+                033 004 0058
+              </p>
+              <p className="flex items-center">
+                <i className="fas fa-envelope text-primary mr-2"></i>
+                office@gdrf.co.za
+              </p>
             </div>
           </div>
         </div>
