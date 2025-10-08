@@ -30,19 +30,15 @@ export default function Home() {
             Restoring Lives
           </h1>
           <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto font-light">
-            GDRF is dedicated to demonstrating the principles of Ubuntu through tangible actions. Our focus areas include disaster preparedness and relief, educational upliftment, and fostering resilience in vulnerable communities. To fulfill these objectives, we aim to secure funding to address our operational challenges and expand our reach, ensuring that we can continue to make a meaningful impact.
+            GDRF is dedicated to demonstrating the principles of Ubuntu through tangible actions. Our focus areas include disaster preparedness and relief, educational upliftment, and fostering resilience in vulnerable communities. To fulfill these objectives, we aim to secure funding to address our operational needs and expand our reach, ensuring that we can continue to make a meaningful impact.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="#donate"
-              className="bg-accent hover:bg-orange-600 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-all transform hover:scale-105 shadow-lg"
-              onClick={(e) => {
-                e.preventDefault();
-                alert("Donation and CSI partnership opportunities available. Support our Computer Centre and community programs.");
-              }}
+            <Link
+              href="/donate"
+              className="bg-accent hover:bg-orange-600 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-all transform hover:scale-105 shadow-lg text-center"
             >
               Support Our Work
-            </a>
+            </Link>
             <Link
               href="/about"
               className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white border-2 border-white px-8 py-4 rounded-lg text-lg font-semibold transition-all backdrop-blur-sm text-center"

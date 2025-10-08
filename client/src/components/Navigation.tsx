@@ -13,7 +13,9 @@ export default function Navigation() {
     { href: "/computer-centre", label: "Computer Centre" },
     { href: "/gallery", label: "Gallery" },
     { href: "/blog", label: "News" },
+    { href: "/newsletters", label: "Newsletters" },
     { href: "/archives", label: "Archives" },
+    { href: "/donate", label: "Donate" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -32,7 +34,7 @@ export default function Navigation() {
               <img 
                 src={gdrfLogo} 
                 alt="GDRF Logo" 
-                className="h-16 w-16 mr-3 object-contain"
+                className="h-20 w-20 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
@@ -58,16 +60,12 @@ export default function Navigation() {
                   {item.label}
                 </Link>
               ))}
-              <a
-                href="#donate"
+              <Link
+                href="/donate"
                 className="bg-accent hover:bg-orange-600 text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors"
-                onClick={(e) => {
-                  e.preventDefault();
-                  alert("Donation and CSI partnership opportunities available. Contact us to learn more about supporting our Computer Centre and community programs.");
-                }}
               >
                 Donate/CSI
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -101,17 +99,13 @@ export default function Navigation() {
                   {item.label}
                 </Link>
               ))}
-              <a
-                href="#donate"
+              <Link
+                href="/donate"
                 className="bg-accent text-white block px-3 py-2 text-base font-medium rounded-lg mx-3 mt-2 text-center"
-                onClick={(e) => {
-                  e.preventDefault();
-                  setIsMobileMenuOpen(false);
-                  alert("Donation and CSI partnership opportunities available. Contact us to learn more about supporting our Computer Centre and community programs.");
-                }}
+                onClick={() => setIsMobileMenuOpen(false)}
               >
                 Donate/CSI
-              </a>
+              </Link>
             </div>
           </div>
         )}

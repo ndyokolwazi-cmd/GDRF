@@ -1,0 +1,115 @@
+You are updating the official **Global Disaster Relief Foundation (GDRF)** website hosted at gdrf.co.za. Apply the following changes exactly and update all related pages for consistency:
+
+---
+
+### 🔧 General Visual & Layout Updates
+
+1. **Logo**
+
+   * Enlarge the logo on the top-left of the page so it’s clearly visible.
+   * Ensure the writing beneath it is legible or remove the writing if unreadable.
+
+2. **Typography & Style**
+
+   * Make all pages consistent in **font, button design, and spacing**.
+   * Ensure uniform section spacing — no cramped or overly empty areas.
+   * Use the same color palette and button style sitewide.
+
+3. **Mobile Optimization**
+
+   * Ensure layout, text, and buttons scale correctly on all mobile devices.
+   * Make sure all calls to action (CTA) buttons are easily tappable.
+
+---
+
+### 🧭 Navigation & Structure
+
+1. Create **a standalone “Donate” page**, separate from the Contact page.
+
+   * Include Back-a-Buddy link, branch code, and a **SnapScan** link/button for users who can’t scan QR codes.
+   * Add a short paragraph encouraging donations and explaining their impact.
+
+2. **Fix internal navigation links**:
+
+   * “Donate,” “Volunteer,” “Partner,” and “Sponsor” must each lead to distinct sections or their own pages.
+   * Remove duplicate routing where all four currently lead to the same destination.
+
+3. Add GDRF’s **social media links** (Facebook, Instagram, LinkedIn, etc.) to the **Contact** page footer.
+
+4. Move **Nelson Mandela Capture Site** content from the homepage to the **Partnerships** section.
+
+   * Use the full name “Nelson Mandela Capture Site” instead of “Nelson Mandela (soboshwa).”
+
+5. Add a menu item called **“Newsletters”** under the main navigation.
+
+   * Each newsletter should open its own PDF version in a new tab (no random symbols or broken formatting).
+
+---
+
+### 🧾 Content Corrections
+
+1. On the homepage, change the sentence:
+
+   > “To fulfill these objectives, we aim to secure funding to address our operational challenges …”
+   > to:
+   > “To fulfill these objectives, we aim to secure funding to address our operational needs …”
+
+2. Remove all **false or outdated project information** flagged by the client, including:
+
+   * Any reference to Toyota’s questioned project.
+   * Any unverified or placeholder content marked “false information.”
+   * Any projects or images not yet approved.
+
+3. In **“June 2025 Update: Computer Centre Launch & Emergency Response”**, rewrite in **future tense**, as the Computer Centre is **not yet established**.
+
+4. In the **News/Blog** section:
+
+   * Replace messy text (hashtags, asterisks, dashes) in the July newsletter with clean text.
+   * Embed the newsletter as a downloadable PDF that includes its images.
+
+5. Expand the **About Us** page:
+
+   * Add Vision, Mission, and a detailed “What We Do” section covering Education, Disaster Relief, and Community Upliftment.
+   * Add brief bios or titles for leadership if available.
+
+6. Ensure **statistics and numbers** across all pages are accurate and consistent.
+
+---
+
+### 💬 Functionality & Communication
+
+1. Fix the **Contact form** so that submitted messages are correctly delivered to GDRF’s inbox.
+
+   * Verify and test the email delivery function.
+   * Show a success message upon submission.
+
+2. Improve **Calls to Action (CTAs)**:
+
+   * Add a visible “Donate / Support” button on every page header.
+   * Make it stand out in color (e.g., orange or green depending on brand palette).
+
+3. Under **Trust & Transparency**, include:
+
+   * GDRF’s registration number, contact details, and PBO information.
+   * Optional link to Annual Report or Financial Overview if available.
+
+---
+
+### 📷 Gallery
+
+* Reorganize the **Gallery** so that each photo aligns correctly with its caption.
+* Replace pixelated or stretched images with high-quality versions.
+* Ensure each caption accurately reflects the image content.
+
+---
+
+### ✍🏽 Final Checks
+
+* Proofread all text for grammar, punctuation, and tone consistency.
+* Ensure all hyperlinks work and open in new tabs where appropriate.
+* Optimize all images for fast loading without losing clarity.
+* Make sure the website feels polished, consistent, and credible — as a professional NGO platform.
+
+---
+
+After completing all these updates, generate a short summary of the key improvements for internal use (e.g., “Changes implemented to improve clarity, trust, and usability”).

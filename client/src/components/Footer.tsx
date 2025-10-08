@@ -10,7 +10,7 @@ export default function Footer() {
               <img 
                 src={gdrfLogo} 
                 alt="GDRF Logo" 
-                className="h-16 w-16 mr-3 object-contain"
+                className="h-20 w-20 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
@@ -59,7 +59,9 @@ export default function Footer() {
               <li><a href="/computer-centre" className="text-gray-300 hover:text-white transition-colors">Computer Centre</a></li>
               <li><a href="/gallery" className="text-gray-300 hover:text-white transition-colors">Gallery</a></li>
               <li><a href="/blog" className="text-gray-300 hover:text-white transition-colors">News</a></li>
+              <li><a href="/newsletters" className="text-gray-300 hover:text-white transition-colors">Newsletters</a></li>
               <li><a href="/archives" className="text-gray-300 hover:text-white transition-colors">Archives</a></li>
+              <li><a href="/donate" className="text-gray-300 hover:text-white transition-colors">Donate</a></li>
               <li><a href="/contact" className="text-gray-300 hover:text-white transition-colors">Contact</a></li>
             </ul>
           </div>

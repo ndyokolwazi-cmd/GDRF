@@ -123,7 +123,7 @@ export default function Contact() {
                         </FormControl>
                         <SelectContent>
                           <SelectItem value="General Inquiry">General Inquiry</SelectItem>
-                          <SelectItem value="Golf Day 2025 - October 3rd">Golf Day 2025 - October 3rd</SelectItem>
+                          <SelectItem value="Golf Day 2025 - February 13th">Golf Day 2025 - February 13th</SelectItem>
                           <SelectItem value="CSI Partnership">CSI Partnership</SelectItem>
                           <SelectItem value="Corporate Partnership">Corporate Partnership</SelectItem>
                           <SelectItem value="Computer Centre Support">Computer Centre Support</SelectItem>
