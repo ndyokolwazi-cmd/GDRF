@@ -10,7 +10,7 @@ export default function Footer() {
               <img 
                 src={gdrfLogo} 
                 alt="GDRF Logo" 
-                className="h-20 w-20 mr-3 object-contain"
+                className="h-32 w-32 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
