@@ -90,7 +90,7 @@ export default function Donate() {
                 Support our ongoing projects through our Back-a-Buddy fundraising platform. Your contribution helps fund specific initiatives with transparent tracking.
               </p>
               <a
-                href="https://www.backabuddy.co.za/gdrf"
+                href="https://www.backabuddy.co.za/campaign/global-disaster-relief-foundation"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors"
