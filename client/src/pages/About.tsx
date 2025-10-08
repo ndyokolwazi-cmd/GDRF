@@ -1,4 +1,6 @@
 import WhatsApp_Image_2025_08_20_at_12_47_21 from "@assets/WhatsApp Image 2025-08-20 at 12.47.21.jpeg";
+import cogtaLogo from "../assets/cogta-logo.jpg";
+import michaelhouseLogo from "../assets/michaelhouse-logo.png";
 
 export default function About() {
   return (
@@ -198,6 +200,36 @@ export default function About() {
             <p className="text-lg leading-relaxed">
               Ubuntu is at the heart of everything we do. This African philosophy of interconnectedness and shared humanity guides our approach to community development. We believe that true progress comes when we lift each other up, recognizing that our individual well-being is deeply connected to the well-being of our communities.
             </p>
+          </div>
+        </div>
+
+        {/* Our Partners */}
+        <div className="mb-20">
+          <h2 className="text-4xl font-inter font-bold text-neutral-900 mb-4 text-center">Our Partners</h2>
+          <p className="text-xl text-neutral-700 text-center max-w-3xl mx-auto mb-12">
+            We are proud to collaborate with organizations that share our commitment to community development and disaster relief
+          </p>
+          
+          <div className="grid md:grid-cols-2 gap-12 items-center max-w-4xl mx-auto">
+            <div className="bg-white rounded-xl p-8 shadow-md hover:shadow-lg transition-shadow">
+              <img 
+                src={cogtaLogo} 
+                alt="COGTA - Department: Cooperative Governance and Traditional Affairs, Province of KwaZulu-Natal" 
+                className="w-full h-32 object-contain mb-4"
+              />
+              <h3 className="text-lg font-semibold text-neutral-900 text-center">COGTA KZN</h3>
+              <p className="text-sm text-neutral-700 text-center mt-2">Department of Cooperative Governance and Traditional Affairs</p>
+            </div>
+            
+            <div className="bg-white rounded-xl p-8 shadow-md hover:shadow-lg transition-shadow">
+              <img 
+                src={michaelhouseLogo} 
+                alt="Michaelhouse School" 
+                className="w-full h-32 object-contain mb-4"
+              />
+              <h3 className="text-lg font-semibold text-neutral-900 text-center">Michaelhouse School</h3>
+              <p className="text-sm text-neutral-700 text-center mt-2">Community Partnership Programme</p>
+            </div>
           </div>
         </div>
 

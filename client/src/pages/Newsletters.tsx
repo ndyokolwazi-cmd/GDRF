@@ -1,6 +1,21 @@
 export default function Newsletters() {
   const newsletters = [
     {
+      id: 2,
+      title: "September 2025 Newsletter",
+      subtitle: "Serving the KwaZulu-Natal Midlands with Compassion and Action",
+      date: "September 2025",
+      description: "September showcased the power of community collaboration through the Morling Street clean-up, disaster relief exhibitions, and climate change workshops. We continue building resilience through partnerships and preparation.",
+      pdfUrl: "/attached_assets/GDRF September Newsletter_1759919971590.pdf",
+      highlights: [
+        "Morling Street Clean-Up with Michaelhouse and community volunteers",
+        "Mzumbe Exhibition with Department of Sports, Arts and Culture",
+        "Climate Change Workshop with Eskom and SA Red Cross",
+        "Material donations from Build It Howick for disaster relief",
+        "Golf Day rescheduled to 13 February 2026"
+      ]
+    },
+    {
       id: 1,
       title: "July 2025 Newsletter",
       subtitle: "A Challenging Month - Fire at 23 Morling Street",
