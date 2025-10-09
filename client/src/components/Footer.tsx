@@ -1,4 +1,4 @@
-import gdrfLogo from "../assets/gdrf-logo-clear.png";
+import gdrfLogo from "../assets/gdrf-logo-white-text.png";
 
 export default function Footer() {
   return (
