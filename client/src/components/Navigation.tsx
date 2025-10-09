@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import gdrfLogo from "../assets/gdrf-new-logo.png";
+import gdrfLogo from "../assets/gdrf-logo-header.png";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -34,7 +34,7 @@ export default function Navigation() {
               <img 
                 src={gdrfLogo} 
                 alt="GDRF Logo" 
-                className="h-20 w-20 mr-3 object-contain"
+                className="h-24 w-24 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
