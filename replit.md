@@ -89,7 +89,7 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Restructured focus areas to three key programs: Disaster Preparedness, Skills Development, and Community Upliftment
 ✓ Added Nelson Mandela quote and Ubuntu philosophy to About page
 ✓ Created dedicated Computer Centre page with program details
-✓ Added Featured Programs section with Computer Centre and Nelson Mandela Partnership highlights
+✓ Added Featured Programs section with Computer Centre and Nelson Mandela Capture Site Partnership highlights
 ✓ Implemented Get Involved section with four CTAs: Donate, Volunteer, Partner, and Sponsor
 ✓ Updated impact statistics to reflect actual numbers (400+ students, 10+ emergency responses)
 ✓ Enhanced social media links in footer with proper accessibility and engagement messaging

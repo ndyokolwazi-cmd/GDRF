@@ -156,13 +156,13 @@ export default function Home() {
               </Link>
             </div>
 
-            {/* Nelson Mandela Partnership */}
+            {/* Nelson Mandela Capture Site Partnership */}
             <div className="bg-green-50 rounded-xl p-8 card-hover">
               <div className="flex items-center mb-6">
                 <div className="bg-green-500 bg-opacity-10 p-4 rounded-lg mr-4">
                   <i className="fas fa-handshake text-3xl text-green-500"></i>
                 </div>
-                <h3 className="text-2xl font-inter font-bold text-neutral-900">Nelson Mandela Partnership</h3>
+                <h3 className="text-2xl font-inter font-bold text-neutral-900">Nelson Mandela Capture Site Partnership</h3>
               </div>
               <p className="text-neutral-900 mb-6">
                 We collaborate with the Nelson Mandela Capture Site Museum to facilitate important community dialogues and educational programs that embody the spirit of Ubuntu and social justice.
