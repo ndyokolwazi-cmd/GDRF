@@ -1,4 +1,4 @@
-import gdrfLogo from "../assets/gdrf-logo-transparent.png";
+import gdrfLogo from "../assets/gdrf-logo-clear.png";
 
 export default function Footer() {
   return (
@@ -10,7 +10,7 @@ export default function Footer() {
               <img 
                 src={gdrfLogo} 
                 alt="GDRF Logo" 
-                className="h-32 w-32 mr-3 object-contain"
+                className="h-40 w-40 mr-3 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
