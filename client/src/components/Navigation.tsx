@@ -30,12 +30,12 @@ export default function Navigation() {
     <header className="bg-white shadow-sm sticky top-0 z-50">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          <div className="flex items-center">
-            <Link href="/" className="flex-shrink-0 flex items-center">
+          <div className="flex items-center flex-shrink-0">
+            <Link href="/" className="flex items-center">
               <img 
                 src={gdrfLogo} 
                 alt="GDRF Logo" 
-                className="h-24 w-24 mr-3 object-contain"
+                className="h-16 w-16 object-contain"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   e.currentTarget.nextElementSibling?.classList.remove('hidden');
@@ -46,8 +46,8 @@ export default function Navigation() {
           </div>
           
           {/* Desktop Navigation */}
-          <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-8">
+          <div className="hidden lg:block">
+            <div className="flex items-baseline space-x-4 xl:space-x-6">
               {navItems.map((item) => (
                 <Link
                   key={item.href}
@@ -71,7 +71,7 @@ export default function Navigation() {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
               type="button"
               className="text-neutral-900 hover:text-primary focus:outline-none focus:text-primary"
@@ -84,7 +84,7 @@ export default function Navigation() {
 
         {/* Mobile Navigation Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
               {navItems.map((item) => (
                 <Link
