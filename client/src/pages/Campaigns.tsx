@@ -31,11 +31,11 @@ export default function Campaigns() {
           <div className="bg-white rounded-xl shadow-lg overflow-hidden mb-12">
             <div className="grid md:grid-cols-2 gap-8">
               {/* Campaign Poster */}
-              <div className="bg-gray-100 flex items-center justify-center p-4">
+              <div className="flex items-center justify-center">
                 <img
                   src={givingTuesdayPoster}
                   alt="Giving Tuesday 2025 - Support Those in Need"
-                  className="w-full h-auto object-contain max-h-[600px] md:max-h-full"
+                  className="w-full h-auto object-cover"
                   data-testid="img-giving-tuesday-poster"
                 />
               </div>
