@@ -15,6 +15,7 @@ import Gallery from "@/pages/Gallery";
 import Archives from "@/pages/Archives";
 import Donate from "@/pages/Donate";
 import Newsletters from "@/pages/Newsletters";
+import Campaigns from "@/pages/Campaigns";
 
 function Router() {
   return (
@@ -26,6 +27,7 @@ function Router() {
         <Route path="/computer-centre" component={ComputerCentre} />
         <Route path="/gallery" component={Gallery} />
         <Route path="/blog" component={Blog} />
+        <Route path="/campaigns" component={Campaigns} />
         <Route path="/archives" component={Archives} />
         <Route path="/newsletters" component={Newsletters} />
         <Route path="/donate" component={Donate} />

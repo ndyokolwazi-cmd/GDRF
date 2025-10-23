@@ -59,6 +59,7 @@ export default function Footer() {
               <li><a href="/computer-centre" className="text-gray-300 hover:text-white transition-colors">Computer Centre</a></li>
               <li><a href="/gallery" className="text-gray-300 hover:text-white transition-colors">Gallery</a></li>
               <li><a href="/blog" className="text-gray-300 hover:text-white transition-colors">News</a></li>
+              <li><a href="/campaigns" className="text-gray-300 hover:text-white transition-colors">Campaigns</a></li>
               <li><a href="/newsletters" className="text-gray-300 hover:text-white transition-colors">Newsletters</a></li>
               <li><a href="/archives" className="text-gray-300 hover:text-white transition-colors">Archives</a></li>
               <li><a href="/donate" className="text-gray-300 hover:text-white transition-colors">Donate</a></li>
