@@ -1,6 +1,22 @@
 export default function Newsletters() {
   const newsletters = [
     {
+      id: 3,
+      title: "Nov-Dec 2025 Festive Newsletter",
+      subtitle: "A Message of Gratitude and Hope for the Festive Season",
+      date: "December 2025",
+      description: "As we close out 2025, we extend our gratitude to partners, donors, and volunteers. November and December brought recovery, service, and renewed hope through Giving Tuesday hygiene pack donations, disaster relief efforts, and preparations for our new premises.",
+      pdfUrl: "/attached_assets/GDRF-Newsletter-Nov-Dec-2025.pdf",
+      highlights: [
+        "Giving Tuesday 2025: 30 hygiene packs donated to Isibonelo High School",
+        "Office furniture donation from Old Mutual Foundation",
+        "Generous contributions from Michaelhouse Community Partnerships",
+        "Moving to new premises at 23 Morling Street in 2026",
+        "Second Annual GDRF Golf Day: 13 February 2026 at Maritzburg Golf Club",
+        "New social media pages: Instagram @gdrf_npc, Facebook: Global Disaster Relief Foundation"
+      ]
+    },
+    {
       id: 2,
       title: "September 2025 Newsletter",
       subtitle: "Serving the KwaZulu-Natal Midlands with Compassion and Action",

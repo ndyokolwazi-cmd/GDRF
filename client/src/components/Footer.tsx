@@ -25,16 +25,16 @@ export default function Footer() {
               <h4 className="text-white font-semibold mb-3">Follow Our Journey</h4>
               <div className="flex space-x-4">
                 <a
-                  href="https://instagram.com/GDRF_KZN"
+                  href="https://instagram.com/gdrf_npc"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-pink-500 hover:bg-pink-600 text-white p-3 rounded-lg transition-colors group"
-                  title="Follow us on Instagram @GDRF_KZN"
+                  title="Follow us on Instagram @gdrf_npc"
                 >
                   <i className="fab fa-instagram text-lg"></i>
                 </a>
                 <a
-                  href="https://facebook.com/GlobalDisasterReliefFoundationNPC"
+                  href="https://facebook.com/GlobalDisasterReliefFoundation"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-lg transition-colors group"
@@ -44,8 +44,8 @@ export default function Footer() {
                 </a>
               </div>
               <div className="mt-3 text-sm text-gray-400">
-                <p><i className="fab fa-instagram text-pink-400 mr-2"></i>@GDRF_KZN</p>
-                <p><i className="fab fa-facebook text-blue-400 mr-2"></i>Global Disaster Relief Foundation NPC</p>
+                <p><i className="fab fa-instagram text-pink-400 mr-2"></i>@gdrf_npc</p>
+                <p><i className="fab fa-facebook text-blue-400 mr-2"></i>Global Disaster Relief Foundation</p>
               </div>
             </div>
           </div>
