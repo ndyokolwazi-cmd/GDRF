@@ -111,11 +111,16 @@ The application is configured for deployment on Replit with the following setup:
 ✓ Created promotional banner system for October 3rd Golf Day with dismissible overlay
 ✓ Integrated SnapScan QR code for donations and banking details on Contact page
 ✓ Added Golf Day inquiry option to contact form for event registration
+✓ Created Campaigns page with Giving Tuesday 2025 Hygiene Pack Initiative
+✓ Updated social media links site-wide (Instagram: @gdrf_npc, Facebook: Global Disaster Relief Foundation)
+✓ Added Nov-Dec 2025 Festive Newsletter covering Giving Tuesday, Old Mutual donation, and 2026 plans
+✓ Created rotating holiday closure carousel banner (December 2025 closure, January 2026 reopening, festive greetings)
 
 ## Changelog
 
 ```
 Changelog:
+- December 20, 2025. Added holiday closure carousel banner, updated social media links, added Nov-Dec 2025 newsletter
 - June 24, 2025. Initial setup and content updates per user requirements
 ```
 
