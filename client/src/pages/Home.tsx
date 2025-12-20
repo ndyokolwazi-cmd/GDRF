@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 
 import WhatsApp_Image_2025_08_19_at_11_53_07 from "@assets/WhatsApp Image 2025-08-19 at 11.53.07.jpeg";
+import newsletterCover from "@assets/GDRF_Dec_Newsletter_2025_1766230462065.png";
 
 export default function Home() {
 
@@ -252,11 +253,11 @@ export default function Home() {
           </div>
 
           <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
-            <div className="bg-gradient-to-r from-primary via-secondary to-primary p-8 text-white text-center">
-              <p className="text-sm uppercase tracking-wider mb-2">www.gdrf.co.za</p>
-              <h3 className="text-3xl md:text-4xl font-inter font-bold mb-2">FESTIVE NEWSLETTER</h3>
-              <p className="text-lg opacity-90">December 2025</p>
-            </div>
+            <img
+              src={newsletterCover}
+              alt="GDRF Festive Newsletter December 2025"
+              className="w-full h-auto object-cover"
+            />
             <div className="p-8">
               <div className="flex items-center mb-4">
                 <span className="bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">Latest Newsletter</span>
