@@ -199,7 +199,7 @@ export default function Contact() {
               <h2 className="text-2xl font-inter font-semibold text-neutral-900 mb-6">Follow Us</h2>
               <div className="flex space-x-4">
                 <a
-                  href="https://instagram.com/GDRF_KZN"
+                  href="https://instagram.com/gdrf_npc"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-pink-500 hover:bg-pink-600 text-white p-4 rounded-lg transition-colors flex items-center justify-center w-16 h-16"
@@ -207,7 +207,7 @@ export default function Contact() {
                   <i className="fab fa-instagram text-xl"></i>
                 </a>
                 <a
-                  href="https://facebook.com/GlobalDisasterReliefFoundationNPC"
+                  href="https://facebook.com/GlobalDisasterReliefFoundation"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-lg transition-colors flex items-center justify-center w-16 h-16"
@@ -216,8 +216,8 @@ export default function Contact() {
                 </a>
               </div>
               <p className="text-sm text-neutral-900 mt-4">
-                <i className="fab fa-instagram text-pink-500 mr-2"></i>@GDRF_KZN<br />
-                <i className="fab fa-facebook text-blue-600 mr-2"></i>Global Disaster Relief Foundation NPC
+                <i className="fab fa-instagram text-pink-500 mr-2"></i>@gdrf_npc<br />
+                <i className="fab fa-facebook text-blue-600 mr-2"></i>Global Disaster Relief Foundation
               </p>
             </div>
 

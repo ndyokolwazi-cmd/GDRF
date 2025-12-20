@@ -140,16 +140,16 @@ export default function Newsletters() {
               </a>
               <div className="flex gap-4 justify-center">
                 <a
-                  href="https://instagram.com/GDRF_KZN"
+                  href="https://instagram.com/gdrf_npc"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-3 rounded-lg transition-colors"
-                  title="Follow us on Instagram"
+                  title="Follow us on Instagram @gdrf_npc"
                 >
                   <i className="fab fa-instagram text-xl"></i>
                 </a>
                 <a
-                  href="https://facebook.com/GlobalDisasterReliefFoundationNPC"
+                  href="https://facebook.com/GlobalDisasterReliefFoundation"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-3 rounded-lg transition-colors"
