@@ -1,6 +1,5 @@
 import Navigation from "./Navigation";
 import Footer from "./Footer";
-import HolidayBanner from "./HolidayBanner";
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -10,7 +9,6 @@ export default function Layout({ children }: LayoutProps) {
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
-      <HolidayBanner />
       <main className="flex-1">
         {children}
       </main>
