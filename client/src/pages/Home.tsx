@@ -1,7 +1,6 @@
 import { Link } from "wouter";
 
 import WhatsApp_Image_2025_08_19_at_11_53_07 from "@assets/WhatsApp Image 2025-08-19 at 11.53.07.jpeg";
-import newsletterCover from "@assets/GDRF_Dec_Newsletter_2025_1766230462065.png";
 
 export default function Home() {
 
@@ -253,28 +252,28 @@ export default function Home() {
           </div>
 
           <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
-            <img
-              src={newsletterCover}
-              alt="GDRF Festive Newsletter December 2025"
-              className="w-full h-auto object-cover"
-            />
+            <div className="bg-gradient-to-r from-primary via-secondary to-primary p-8 text-white text-center">
+              <p className="text-sm uppercase tracking-wider mb-2">www.gdrf.co.za</p>
+              <h3 className="text-3xl md:text-4xl font-inter font-bold mb-2">JANUARY 2026 NEWSLETTER</h3>
+              <p className="text-lg opacity-90">Community Support, Events & What's Ahead</p>
+            </div>
             <div className="p-8">
               <div className="flex items-center mb-4">
                 <span className="bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">Latest Newsletter</span>
-                <span className="text-neutral-900 text-sm ml-4">December 15, 2025</span>
+                <span className="text-neutral-900 text-sm ml-4">January 2026</span>
               </div>
-              <h3 className="text-2xl font-inter font-bold text-neutral-900 mb-4">Nov-Dec 2025 Festive Newsletter</h3>
+              <h3 className="text-2xl font-inter font-bold text-neutral-900 mb-4">January 2026 Newsletter</h3>
               <p className="text-neutral-900 mb-6 text-lg">
-                As we close out 2025, we extend our gratitude to partners, donors, and volunteers. This edition covers Giving Tuesday hygiene pack donations, generous contributions from Old Mutual Foundation and Michaelhouse, and our upcoming move to 23 Morling Street.
+                As we start the new year, we share updates on community support efforts including helping the Ngubane family after a house fire, our upcoming move to new premises, and strengthening disaster preparedness through workshops and collaboration.
               </p>
               <ul className="text-neutral-700 mb-6 space-y-2">
-                <li className="flex items-start"><i className="fas fa-check-circle text-secondary mr-2 mt-1"></i>Giving Tuesday 2025: 30 hygiene packs donated to Isibonelo High School</li>
-                <li className="flex items-start"><i className="fas fa-check-circle text-secondary mr-2 mt-1"></i>Office furniture donation from Old Mutual Foundation</li>
-                <li className="flex items-start"><i className="fas fa-check-circle text-secondary mr-2 mt-1"></i>Second Annual GDRF Golf Day: 13 February 2026</li>
+                <li className="flex items-start"><i className="fas fa-check-circle text-secondary mr-2 mt-1"></i>Supporting the Ngubane family after devastating house fire</li>
+                <li className="flex items-start"><i className="fas fa-check-circle text-secondary mr-2 mt-1"></i>New premises expected to be fully operational by end of February</li>
+                <li className="flex items-start"><i className="fas fa-check-circle text-secondary mr-2 mt-1"></i>Disaster Risk & Vulnerability Workshop (27-29 January 2026)</li>
               </ul>
               <div className="flex flex-wrap gap-4">
                 <a
-                  href="/attached_assets/GDRF-Newsletter-Nov-Dec-2025.pdf"
+                  href="/attached_assets/GDRF-Newsletter-January-2026.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-primary hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center"

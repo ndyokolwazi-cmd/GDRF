@@ -1,6 +1,21 @@
 export default function Newsletters() {
   const newsletters = [
     {
+      id: 4,
+      title: "January 2026 Newsletter",
+      subtitle: "Community Support, Events & What's Ahead",
+      date: "January 2026",
+      description: "As we start the new year, we share updates on community support efforts, upcoming events, and exciting news about our new premises. We continue to stand with families during difficult moments and strengthen our disaster preparedness work.",
+      pdfUrl: "/attached_assets/GDRF-Newsletter-January-2026.pdf",
+      highlights: [
+        "Supporting the Ngubane family after devastating house fire in Ezinketheni",
+        "Golf Day postponement - new dates to be announced",
+        "New premises expected to be fully operational by end of February",
+        "Disaster Risk & Vulnerability Workshop attendance (27-29 January 2026)",
+        "Continued disaster preparedness collaboration with uMgungundlovu District Municipality"
+      ]
+    },
+    {
       id: 3,
       title: "Nov-Dec 2025 Festive Newsletter",
       subtitle: "A Message of Gratitude and Hope for the Festive Season",
